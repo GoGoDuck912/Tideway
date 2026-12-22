@@ -1,0 +1,53 @@
+config_version=5
+
+[application]
+
+config/name="Tideway"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Tideway"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/version="0.15.0"
+config/description="Ride Sydney Harbour by jet ski and windsurf board."
+run/main_scene="res://start.tscn"
+boot_splash/image="res://harbour.png"
+boot_splash/bg_color=Color(0.0117647,0.0784314,0.129412,1)
+boot_splash/fullsize=true
+boot_splash/use_filter=true
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+rendering_device/driver.macos="metal"
+anti_aliasing/quality/msaa_3d=0
+camera/depth_of_field/depth_of_field_bokeh_shape=2
+camera/depth_of_field/depth_of_field_bokeh_quality=2
+
+[shader_globals]
+cloud_offset={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sun_radiance={
+"type": "vec4",
+"value": Vector4(0, 1, 0, 0)
+}
+reflected_weather={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+
+[threading]
+worker_pool/max_threads=3
+
+[internationalization]
+
+locale/fallback="en"

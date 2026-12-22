@@ -1,0 +1,2030 @@
+{
+  "version": "0.15.0",
+  "archive": "Tideway-Harbour-0.15.0.zip",
+  "files": {
+    "aerial_grass_rock_diff_1k.jpg": {
+      "size": 666655,
+      "sha256": "57b8041bfe0d0f01430e4dbaad45e7ddddf0a9fc97317f90dbc51f7b0d9e1b5d"
+    },
+    "aerosol455.bin": {
+      "size": 2097152,
+      "sha256": "bf678d86ae9ce5d2385bb502fc3f4708538c47e848999f6450fabfec0b2392b9"
+    },
+    "air.hdr": {
+      "size": 16409672,
+      "sha256": "c9fdbde395195c112bffeef8e89842677ed3f9f798477ec01baf170608051cd6"
+    },
+    "alfred405.bin": {
+      "size": 1343016,
+      "sha256": "318daf2098b09817c14b28395f229f7e323f631d6a2495152a9618d093815efb"
+    },
+    "alfred405green.json": {
+      "size": 1452,
+      "sha256": "6ae6d1cbbef0b7b1c33faa32f366a41e4bc4404a5ae5d93cddb29eee561c504b"
+    },
+    "alluvium.bin": {
+      "size": 5610550,
+      "sha256": "f161066ea0f8a60c99b28b021a265115e752f014538323c4be1a31739244888d"
+    },
+    "ambience.mp3": {
+      "size": 154065645,
+      "sha256": "20f3a425983bdecc7ce7e4c0ae85ae67d3055d1f345f200339ee8207d6448fbd"
+    },
+    "annex370.bin": {
+      "size": 2932336,
+      "sha256": "d040972a3e81feb2d9a4ee15413ea4d1f5e8af6df316dfe1e91ae98bcb4905cb"
+    },
+    "anzac.bin": {
+      "size": 1602703,
+      "sha256": "0ed6d2ab3c23cf990dd756661c8feff37a7ad4c736fc80f8f8e72e908d33b6a1"
+    },
+    "apart387.bin": {
+      "size": 4214188,
+      "sha256": "dbb59821ccd90503c1ccfb569173cf2fa7358510d0691af1b5f6d2e7bfefd8b8"
+    },
+    "apartments.png": {
+      "size": 2570827,
+      "sha256": "22630d582be575f96bbdb37416a8d99979f9337f63e6d4f8bfe5c4a7b7ba4dac"
+    },
+    "approach353.bin": {
+      "size": 2614840,
+      "sha256": "d4f7d08eacc5dd0c0dddb75e90084da254afd999905938879f04329c6c1cf536"
+    },
+    "approach353.json": {
+      "size": 4147,
+      "sha256": "4e52ae01abcd2a61e1df7712da8711dd0ed524059678f86bc8c025e1fc4463f2"
+    },
+    "approaches.bin": {
+      "size": 1133623,
+      "sha256": "b6273c912ba8a2f828b9bcd81e2f166caa63ee479af95cf39a09f0ab0af630b4"
+    },
+    "apron385.bin": {
+      "size": 8216756,
+      "sha256": "ce09df3d2d903f3ee9e49dd737cdc4ade811d4108e0dc534c2b9ecf0e7bc1f70"
+    },
+    "aquatic372.bin": {
+      "size": 5903416,
+      "sha256": "ea08322fac274f4f25792bacd6d4038721bf53bb637096119055d5878c846aa3"
+    },
+    "araucaria141.bin": {
+      "size": 6484288,
+      "sha256": "40e8d25ea346def0eb64e062729502f75c6e9a88ec1aaaaa16ac4cd9dc22ce9e"
+    },
+    "araucaria141.png": {
+      "size": 4591984,
+      "sha256": "5f39b0d0c8fc96f62c1e3362158015ada0556f216fe19fa61e0e2081d92e5e32"
+    },
+    "arches.bin": {
+      "size": 1244581,
+      "sha256": "fa033581987821f5e4971e53f02769ddc9b5573b2b07fb4d6870f2f9a425844f"
+    },
+    "arms225.bin": {
+      "size": 435932,
+      "sha256": "b523db64cd297125d096c827d418c75729097ab6bb75de329357a16bb8c35c57"
+    },
+    "arms225_water.bin": {
+      "size": 148400,
+      "sha256": "08748c7028fc2298cc989773fd14b172693996fcb290237f0ba80c0ba121ddf9"
+    },
+    "asphalt_02_diff_2k.jpg": {
+      "size": 3075676,
+      "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c"
+    },
+    "asphalt_02_nor_gl_1k.jpg": {
+      "size": 1240122,
+      "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3"
+    },
+    "asphalt_02_rough_1k.jpg": {
+      "size": 544032,
+      "sha256": "70ba3edc65525eb4dc366cf010ca7ae0bd34e0251ff0225c2dad627a873d0712"
+    },
+    "atelier.png": {
+      "size": 3045304,
+      "sha256": "02f3ab7e4b763c3addf5844666d01bd3e42ee6c17bebb377e4a7a73d4e6d6326"
+    },
+    "azur425.bin": {
+      "size": 1286264,
+      "sha256": "64cf74ef7eb76734f8494a2b84c29f66bd790a0c18f5f7df440628bcc6a7cc70"
+    },
+    "back383.json": {
+      "size": 22096,
+      "sha256": "c327ab7f22b882b7c13eda403925e203e4e73adee2ce874b0fca1fd05a38acdf"
+    },
+    "balmain.bin": {
+      "size": 3505585,
+      "sha256": "ec8d03d9880b11c588b4964f36fdfb7d7df17e057b9000969511db8bf3dcca6d"
+    },
+    "balmoral.bin": {
+      "size": 222315,
+      "sha256": "795c91f1abd717cf03333c785c4f210d842bda611c18ff19d22bed7fbda72167"
+    },
+    "bank346.bin": {
+      "size": 9067134,
+      "sha256": "4483bfc3268d3e760d734479bded69b7cf67e44b9ecd5d8ff77d3a7e1b40a02b"
+    },
+    "banksia.bin": {
+      "size": 4653073,
+      "sha256": "1380d4be9c27dab22100c5617ddcf72690ea35af43b8c53e5645070e8c2a5fb6"
+    },
+    "bar233.bin": {
+      "size": 1866616,
+      "sha256": "5642152de0af9aacb4e81e3bd4aa09057c9b0f865f6697161859740e90e61b29"
+    },
+    "bar233_water.bin": {
+      "size": 528460,
+      "sha256": "d9112f692fa792b61275d1af349c09f9c5fd697d82cca376c44fdbf8595a8880"
+    },
+    "baths.bin": {
+      "size": 1168502,
+      "sha256": "d7d673340a2220d037ee2c03517cef76da6d5034224af80ddb790a89f0d502ae"
+    },
+    "battens263.bin": {
+      "size": 1596648,
+      "sha256": "be4fa71a9cb2eb474a1508aa8169f571da7f5529e379fe2068a7d7c9f93022a3"
+    },
+    "battens263_water.bin": {
+      "size": 326992,
+      "sha256": "bc0216f4252a2b01e44b75c48dd1fd027e03d3309306c81bcfa27e9312a66728"
+    },
+    "bay344.hdr": {
+      "size": 10632820,
+      "sha256": "b65c20ab7ca058fbfebc2f05c2ce9d3931bbcfaab0d3071a6ea3f329c8e5016f"
+    },
+    "bayrun.bin": {
+      "size": 82284,
+      "sha256": "f467266a3c5b7926b06920a7239a893e43cc4bd3c6fd591bcbc55ca53123cfa2"
+    },
+    "bedding.png": {
+      "size": 4123092,
+      "sha256": "a4cb6a4c1c18e837d417b648a8038ec8ffd7ad48c273ee21903429ef63d7fc1a"
+    },
+    "bells.bin": {
+      "size": 1158048,
+      "sha256": "afdf439299ff766ed417faa7b9841055e3210a76d1bdee6ab5835c0958e4a38a"
+    },
+    "bells.json": {
+      "size": 321,
+      "sha256": "921077ef258c09d8fef6d9c54b305894997bba8f32230847eb048cbae121d60d"
+    },
+    "berth110.json": {
+      "size": 122,
+      "sha256": "74222dccc05e09dbe091a6e0cde8870af0322b9ff5aa58a2b90a692e2763a5d0"
+    },
+    "biome140.png": {
+      "size": 15937520,
+      "sha256": "96e6ed5b0215643fbf56f403a395c9fd460e0b2e82d5792d341d6bdc2cdb707e"
+    },
+    "bistros.bin": {
+      "size": 662951,
+      "sha256": "b1fee733a52bbe99cfa758619b3d323d96cd3485a73baeba41064d52fc9e3853"
+    },
+    "boarding.png": {
+      "size": 687692,
+      "sha256": "a579bc461d05a399e8cee1f0d39a538f6c29226489f8f55c2a3c1505e656a50a"
+    },
+    "boats358.json": {
+      "size": 652,
+      "sha256": "5d1fc7568bd5fdd371acff0319a65574aa88a4873e14282264991707864638c9"
+    },
+    "boats372.json": {
+      "size": 215,
+      "sha256": "c2d4ad821681b7ccf1c35e3bc379de7e6aecbcc90c64bde7004a7939f284bdbe"
+    },
+    "boats385.json": {
+      "size": 2333,
+      "sha256": "dfa90563e1405885ae3c44bb265983bc51aebb4542eda10092c5c04962d69844"
+    },
+    "boatsheds.bin": {
+      "size": 284324,
+      "sha256": "5b737980546eef75892818107063f7e2fab6799f7bad46cc08f74fc1743f38d5"
+    },
+    "body225.bin": {
+      "size": 2308900,
+      "sha256": "0cfcf22e0b1c8b7d41f786aad1a80371e3c54b970f96f40baa7d9e2ac65dcd1e"
+    },
+    "body225_water.bin": {
+      "size": 698848,
+      "sha256": "0f80862cc2445a1f3de481895d7cd271c212b7eaeabd5071ae766d22b70254bd"
+    },
+    "bole868.bin": {
+      "size": 996,
+      "sha256": "02da92a696003394840e3d1ecefbae496b8b77ed9dd96ea1a42a5432d954ec3d"
+    },
+    "bonito425.bin": {
+      "size": 1304120,
+      "sha256": "13bee3c53aefcb00bc00b4d048dab257f88b5bebe21a931469ad2023a127caf0"
+    },
+    "booraghee.bin": {
+      "size": 527424,
+      "sha256": "526996f65720b2c94f64f80f03954a26658650a57299d02d2b9439c5048ec8ab"
+    },
+    "boot244L.bin": {
+      "size": 731148,
+      "sha256": "0b6b7bd8271a3787d2eb4e0972dabf60d92b80df7744584f5a1fab6d40fa6ae5"
+    },
+    "boot244R.bin": {
+      "size": 731148,
+      "sha256": "d31c4e757c42e2415018983df911b4aa2074c0f4f3a6cb5724c27fdb66ae5dc2"
+    },
+    "bower.bin": {
+      "size": 1580008,
+      "sha256": "6fe363419dab963d10eb6f0791e79b9e6a91af4ed4668fdbe700c23871f5da6b"
+    },
+    "cahill402.bin": {
+      "size": 4150264,
+      "sha256": "d455ee4c2e2cbcd5b27fd7df5d100cef8f0b4f999ed46b4a5c2dc9f9bbab80a0"
+    },
+    "cahill402green.json": {
+      "size": 1004,
+      "sha256": "57c5a0d6754e0bcfb573ea73ac863e12d19caba4126831ac27909ec045c4b6df"
+    },
+    "camera118.json": {
+      "size": 212081,
+      "sha256": "ac014c507216424c456a409f3b19c72affeae90998b3eb06d9334afaf0b03eb7"
+    },
+    "canopy504.bin": {
+      "size": 28311552,
+      "sha256": "c11a841ceb14ff4f22029e0c64d86522c82a0b05add973f72e691cee758422c4"
+    },
+    "cantilever.bin": {
+      "size": 576132,
+      "sha256": "6c5d2f81a7b6bf7047fee6371f27c2d8bccf3312fa15f0e87cfdaf7d79670326"
+    },
+    "cap246.bin": {
+      "size": 1595920,
+      "sha256": "d57f991309f3fd34325f27da8ba7dbc5cfc538d5255ffb6deba5e7013e78c70a"
+    },
+    "capes.bin": {
+      "size": 194376,
+      "sha256": "d6e3c4e2140e633d0a93714ad6f20931afe201fae0414ada4c1b8fb39f3e44d8"
+    },
+    "catchment.bin": {
+      "size": 501382,
+      "sha256": "c1f5004dc337e69088d965bbad874fe8ed7bffb9cdd226ac9b27aca59ed4b57f"
+    },
+    "chart441.png": {
+      "size": 12431786,
+      "sha256": "bb54ab35021cc91f7b6c5d3512239c2d6dfc6cf9dc232cd463b5aab13ba0bb3d"
+    },
+    "chart66.jpg": {
+      "size": 3057718,
+      "sha256": "633b1f93d05eaa5b9dcac3b42ed376bd970251fc76b92e7298382e77474645c7"
+    },
+    "charters.json": {
+      "size": 2198,
+      "sha256": "b34d4cd1e72badf2eed7a04350ebe944bbe40bd60b54aadf57e36db71179c42f"
+    },
+    "chips381.json": {
+      "size": 486,
+      "sha256": "37d561f400c9375afa162b0dd9dc2788ea78f13cc23b56bd2b6429b509d79661"
+    },
+    "chop132.bin": {
+      "size": 17694720,
+      "sha256": "4aabced8ada7d0d4a86d8a398e9537b0942e7c587c4ed2c02ab067866ef804fb"
+    },
+    "city.bin": {
+      "size": 116587356,
+      "sha256": "ea27f29ea0f192def6a109cb8e2f7931aec41f36c2091973ebed181a08a54029"
+    },
+    "classics.bin": {
+      "size": 1016971,
+      "sha256": "849f4229de13990cd8c6bf48c0a49a4dfa2eb483237d195ebea721819b366484"
+    },
+    "cloud410.hdr": {
+      "size": 10889694,
+      "sha256": "fe8c2cc07420de3f066f5de37b2d1c53c5a5b34c979307c69dee44dd607a4489"
+    },
+    "coast_sand_rocks_02_diff_1k.jpg": {
+      "size": 839184,
+      "sha256": "78eae8ce6209f79417a15ba863fe828f983c22f7e63a9ee3ef504a0062a05ea9"
+    },
+    "cockle.bin": {
+      "size": 4569600,
+      "sha256": "e08bb3b993b13ecf449470633429a02d5647efa523f2b07f0e490518727b4c8e"
+    },
+    "cockle357.bin": {
+      "size": 5829584,
+      "sha256": "ed2819c909fc01f0382499fca38fd85c66286d4e1dbfdea7173246b567a77958"
+    },
+    "commute.bin": {
+      "size": 197408,
+      "sha256": "3ae1321a0aa60e3e8ad78cab07d44358dc210567a30d8bf3fbd2bb8377a6a62c"
+    },
+    "commuters.bin": {
+      "size": 6302424,
+      "sha256": "fc5b9fdb3ca45daa355f54c153d3a9a13e0f91311bb27f8055f136d7e81486bc"
+    },
+    "concrete_layers_diff_2k.jpg": {
+      "size": 2901509,
+      "sha256": "69b7e18c9a58621083d472b638fad6a7d31922b1ee5f109c918ad3703617a563"
+    },
+    "concrete_wall_009_diff_2k.jpg": {
+      "size": 2573465,
+      "sha256": "abcdc1ad41eb5cd58ba158f954cb00bae57c2eba13f90a1145f04edfc85cc617"
+    },
+    "concrete_wall_009_nor_gl_2k.jpg": {
+      "size": 2229634,
+      "sha256": "7523d077dc6d99defa5189dba3b735fce4d6ecad192009cd46eea8ed98bbbea4"
+    },
+    "corso.bin": {
+      "size": 330119,
+      "sha256": "facf2242ef793fcea4c980c218407be66f0160f5234bb896db98eef4944ade60"
+    },
+    "cotton345.hdr": {
+      "size": 12212338,
+      "sha256": "0ebd1681440dc017acfe14d4aeaf101d4f63cd713a9c2bfe02f929c901fa375f"
+    },
+    "course.json": {
+      "size": 368,
+      "sha256": "8bc01bae69cd09ed44043da67597bcda3b72861930cbe16a9f465e703a3fd4e4"
+    },
+    "course309.bin": {
+      "size": 2156892,
+      "sha256": "4ef379fee7e399d57bb2901566a34834d27ffe9bbe90b53708a28e92b0960de4"
+    },
+    "courseside.bin": {
+      "size": 4842978,
+      "sha256": "7b1179d0d67e1ddfcc610de2ffb56a3c25f088e2752cc1a53ff240927eeab903"
+    },
+    "cove342.bin": {
+      "size": 5224656,
+      "sha256": "f8f6addd5b90d2bc8987e5da1436383e9179160264f6bbd69a896d172671815f"
+    },
+    "cove570.bin": {
+      "size": 1762380,
+      "sha256": "0ed7f70c96c298b4617ba3dc8ba651c1eda1985b9ffe4100acf54aa457e5ebbb"
+    },
+    "cove570_lod.bin": {
+      "size": 331572,
+      "sha256": "6c1f017b5589803ee3aa4421b5992f06312d37424defaae43329053043fe36fc"
+    },
+    "cross_sea457.bin": {
+      "size": 23887872,
+      "sha256": "9d43ae97bfc88340c68e36ca26b8a8f68c3e61bd7ed62e833cd379f9e40c2f2a"
+    },
+    "crossings.json": {
+      "size": 101300,
+      "sha256": "978c16de733198e7ab4c3df830578cba9b8bc09825351e70c8cbb719c015b517"
+    },
+    "crown138.bin": {
+      "size": 20971520,
+      "sha256": "0ed1341b358a76f51d622c0d0aebda624b688901f5d32dd094106529bb669d06"
+    },
+    "crown349_0.png": {
+      "size": 5669677,
+      "sha256": "a2ded975ebe01b2899f98b6a2b9f138f3bb0d3ecbcb43e57d76a23525074f356"
+    },
+    "crown349_1.png": {
+      "size": 5037104,
+      "sha256": "a6afb4aa95617a4a63bc8ac43feaa49ec5f198ecbbe152cef98cd256db889df7"
+    },
+    "crown349_2.png": {
+      "size": 6526104,
+      "sha256": "bc6256200accad1deff9963cbe15311361766e904b4083710d5c187f2ba5ed5e"
+    },
+    "crowns349.bin": {
+      "size": 197680,
+      "sha256": "49269fac65bd7007737b4fd98805d0c46b564047b51d0e9c05520bf560a331a9"
+    },
+    "crowns431.bin": {
+      "size": 6763476,
+      "sha256": "2ca571cb88c5a26d52fed51b9f217edeb8a93e300adec1e18f8596f31ef34193"
+    },
+    "crystal.bin": {
+      "size": 576589,
+      "sha256": "223f6713fa7e72b0e715d29b7b0656b1feccc48319ad3773058ccbb1feb291c6"
+    },
+    "cut124.bin": {
+      "size": 296772,
+      "sha256": "8fe24782c69ee064e0930246d05fc341875cf61909056b5749723fad16d1cde0"
+    },
+    "cut339.bin": {
+      "size": 4649592,
+      "sha256": "5145095842e722ab93f5b95f25ff3f22ed245d615f3bb051bed5438c971dfda0"
+    },
+    "cutaway383.bin": {
+      "size": 2677368,
+      "sha256": "c1d0be544f02b83f84855c3e5d592a81d61c90ba38482f76a39f1080a0996ba6"
+    },
+    "dalbora.bin": {
+      "size": 376326,
+      "sha256": "9dde0396149321fb69e108b89be5234fa1706b6d9cef3af6f1571574bec81c74"
+    },
+    "datum145.bin": {
+      "size": 9464856,
+      "sha256": "96e3e316e4bbea8d1c113c44304f48b7f618eaccef31185cf1d330ad24d8aedf"
+    },
+    "dawes393.bin": {
+      "size": 12329896,
+      "sha256": "6a39a185b3184db8d5646d331f5f39bc442697522a74905c30db7af88a51e05a"
+    },
+    "dawes434.bin": {
+      "size": 4372488,
+      "sha256": "d53cb08df2949ff025bb8e90e9b7c5320c1ac54cc0480107676e55c8ff7571b8"
+    },
+    "dawes434.json": {
+      "size": 21426,
+      "sha256": "2139dae47d8b47d537ad2a2a6ac4b0f5d5f6494baf19d7789bba7cf278b4b823"
+    },
+    "day.hdr": {
+      "size": 5451493,
+      "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198"
+    },
+    "daylight.bin": {
+      "size": 4199588,
+      "sha256": "3f5911cf31e4c273bd86fb1d7404ea1e80c8164eaf6e5dcf17eea99de5424d46"
+    },
+    "dayrooms.bin": {
+      "size": 77825745,
+      "sha256": "fa821802f45aac05f5159f2c57f47dcb9f15bfc25d1399b5febde9d7ce3a58c3"
+    },
+    "deck151.bin": {
+      "size": 221612,
+      "sha256": "1032dc2dfd576207a32d058c68a7f3ee323f95f847aa5fd1d1e6e20c5d9f68b5"
+    },
+    "deck262.bin": {
+      "size": 3300232,
+      "sha256": "be5a7e3ac8a04d077dc9237e1def3994f5afa86a54f36bf2ba24358281e31027"
+    },
+    "deck262_water.bin": {
+      "size": 513552,
+      "sha256": "28fca725276df6bc0587634ca36e9adc9c3b586b407e7afb13d0a26cdfb57886"
+    },
+    "denison.bin": {
+      "size": 888310,
+      "sha256": "63c6d696bcb05a072e459d5b3a80a61057dcceb76cd50601c024a27dbef21f71"
+    },
+    "depth.bin": {
+      "size": 20488002,
+      "sha256": "a31895082698aa1db23b4de2e1a118da0540c571c07c6e75ac873b9e048670ea"
+    },
+    "detail102.bin": {
+      "size": 32763493,
+      "sha256": "c27f36d85384ae1f8588533b4dd3001f89d61fe86c812b37b97d256d77845551"
+    },
+    "dinghies.bin": {
+      "size": 84810,
+      "sha256": "6543dae920b24500d131968a7a4a5903a25494e6b64ddd6cc76aedf2819a8cfb"
+    },
+    "dining.png": {
+      "size": 2851183,
+      "sha256": "733119407b3598019f8a63904a96e1b2e163ff01faad7d1a09fad489ce9dd868"
+    },
+    "dirty_concrete_diff_2k.jpg": {
+      "size": 2952697,
+      "sha256": "774ed7fec21f4fe14d625b3d21d3fd882a766a7f63e16217f32f8513b93f78bc"
+    },
+    "district.bin": {
+      "size": 2030336,
+      "sha256": "10a3222182e36851e437b80c52173812f32d3b54826f196cc40025d84e4ffd6c"
+    },
+    "district.json": {
+      "size": 5048,
+      "sha256": "32c18e63f757c24c2978ca7e4c2f9bb3738f2f4167dc057692f49f188e6a4909"
+    },
+    "dockhand.bin": {
+      "size": 797143,
+      "sha256": "5ef3a7945b81c20f6ec154fe9f4da6c1b46b5880d162cf9f20a61ff5dbf3edfa"
+    },
+    "dressing.bin": {
+      "size": 646312,
+      "sha256": "05c00ff6c7f6c4db578dfe211acf49d56c287ab94d5ebeeae2dde55dc9165267"
+    },
+    "drift410.hdr": {
+      "size": 12131852,
+      "sha256": "07905c1dcab6d92fd80a715d847e1719be97a775a01fdcb6d875132388e4971b"
+    },
+    "drives367.json": {
+      "size": 563,
+      "sha256": "3d65266e1a549014fb860227957cb9f40b467dba58104582fad370b95e71c8a6"
+    },
+    "drydock.bin": {
+      "size": 3767316,
+      "sha256": "e4dbe019df6a6e7c2108645d8fb152108dfa86b269be2084ca4ba7f5b727c6c4"
+    },
+    "dusk.hdr": {
+      "size": 4434394,
+      "sha256": "99451201586489ef3288c97bfac2a2ac232a5491c51a1faf0ec8ea39f3ccd533"
+    },
+    "dye481.bin": {
+      "size": 6291456,
+      "sha256": "e73a8f0d834d0d5d2d085a8de7187a1b4c48e520a5cfc033885496ce1f1eb950"
+    },
+    "east178.bin": {
+      "size": 680624,
+      "sha256": "5e105ea319e184cf34f72de8578e7920a985834f929a0fe1e2438c4fe7c293f1"
+    },
+    "east409.bin": {
+      "size": 6970044,
+      "sha256": "f3c4f0b2a5ace1a3520ddefe1e97b01763da48bfc3eae50fd0400d80a37352ab"
+    },
+    "east409green.json": {
+      "size": 4655,
+      "sha256": "cf9bfa4c2cda62dd1a8bb9af9aeec3b6f0c8f06f81b5051d356c18a39836ae39"
+    },
+    "easternships.bin": {
+      "size": 1679711,
+      "sha256": "892b81339c4b55547e2d0601092626aaedd432ec08c63432ab6846bc8b7c6cfe"
+    },
+    "eastgate.bin": {
+      "size": 107614,
+      "sha256": "2b880045db390c48e20ca78c418a978bd4e2c2db163d290751a0a47c51af8f47"
+    },
+    "eaves.bin": {
+      "size": 2002118,
+      "sha256": "aebcfed3be0572c4e70cf57e5d46390049dcef9e4d90deaf855c60aa187ea451"
+    },
+    "estate206.bin": {
+      "size": 16462160,
+      "sha256": "053689f5174a173f6f02cbb5120dcb0c70103073d39e1b25528c1b30287e5354"
+    },
+    "estuary142.bin": {
+      "size": 14155776,
+      "sha256": "cc6c2b15834acf2ea695b5e0f97749c00dc2641e7fdeaca66806577fbfaf8e97"
+    },
+    "eucalypt372.json": {
+      "size": 10241,
+      "sha256": "cb297dba19ba78a3651e9423a6d46486f8c80d24d5d6a584cfb361005584a3a9"
+    },
+    "events.json": {
+      "size": 51413,
+      "sha256": "27d7e4c75a91d8c4e714c6a312b57186f6478f29f5736fd3117e5e8f136d3023"
+    },
+    "face229.bin": {
+      "size": 1737696,
+      "sha256": "7a9469dfe77d4b7e619874a5575976138e0fd8bcdc9187c702adcd933f831e8d"
+    },
+    "facefit325.bin": {
+      "size": 71800,
+      "sha256": "3701878505fb9452f926f1bc0868f0be957cf9fc1bf3a6b56e120ce241281aad"
+    },
+    "facet132.bin": {
+      "size": 7299072,
+      "sha256": "bc26f367f2dd56156983ab6ec6590db0560ae4c8330a25423b21ead90e451a4e"
+    },
+    "fair101.json": {
+      "size": 211276,
+      "sha256": "c36b07d7bc656e165fb8dcb26e3882f5f69659a7e12f9aa29d0a3efc0ec7b33d"
+    },
+    "fairlight.bin": {
+      "size": 147011,
+      "sha256": "e71d18c9f96c6cbd77554f707cf1068515e90c9d9c4b7197b18dc2176ab8d425"
+    },
+    "fascia432.bin": {
+      "size": 36328,
+      "sha256": "97dc211abbce3d02fa4c89a8c0a57347bb1836b3854b3a2b68011639ac29edd6"
+    },
+    "fast568.bin": {
+      "size": 1966288,
+      "sha256": "ee0210c57c18702a34cc02cfcc37dcb4296c066b7c3ff0367856822d7c3299a8"
+    },
+    "fast568_lod.bin": {
+      "size": 234828,
+      "sha256": "9f21f1e8b88915ded0da149846b704e251554dfa75180aedec020cb80be3de55"
+    },
+    "ferries401.bin": {
+      "size": 6721936,
+      "sha256": "2cb614f09c169770f61996092dc4334cc5d83f81b2f8a31c4236a0ec3f3a80bc"
+    },
+    "fetch132.bin": {
+      "size": 5127620,
+      "sha256": "881123992d1e3e3301a10c9e94c4dd53869cbfd8dfa0e7685ee9c85c7709d7ce"
+    },
+    "fibres271.bin": {
+      "size": 8388608,
+      "sha256": "7e4ab354ced4fd109ed359551d2e9b2a6326cf1103acfda0ff403b1bb6e46515"
+    },
+    "figure225.json": {
+      "size": 1931,
+      "sha256": "61d6d8a949b704a737c5dfb069970f650e5d5dcc64c9d5ad447ebf2e792197ed"
+    },
+    "filament417.bin": {
+      "size": 33962644,
+      "sha256": "4e682b3ba3a318a6fa85ff3decccce36bdddcb2fd370a3bbe39cdd055c7124a2"
+    },
+    "fleet533.bin": {
+      "size": 2192052,
+      "sha256": "f5b2c38a132eb5e72d160f58734379032fa6b4b64c4e01e0229f081a285a4bc6"
+    },
+    "fleet533_lod.bin": {
+      "size": 287204,
+      "sha256": "94360f985b8f2114099d4b7266a75876f19a62144776dbc5c1ec9b17c88d5b46"
+    },
+    "flow220.bin": {
+      "size": 5127620,
+      "sha256": "1753285c2ecff294d9ec4a571ca179d8afc684b2534973ada1bbc8392b6fc56a"
+    },
+    "flow283.json": {
+      "size": 697,
+      "sha256": "18a0d34053d63827fecd9e857f189a9f8efc81013d4d4b1c774a17101165c548"
+    },
+    "fluvial.bin": {
+      "size": 29742013,
+      "sha256": "8f89ceb06252351312668e322c6e3c7a06a0cf614b22d7f870c9171f2816d153"
+    },
+    "forum360.bin": {
+      "size": 5604184,
+      "sha256": "e9de1f14881d9cc387bf09f504c259fb34d9bcb625ee951b23805fe8a2708e16"
+    },
+    "freeway355.bin": {
+      "size": 10020792,
+      "sha256": "56cda291e81ce6a2fa42e2a7e269f82f51eb82afa68adfcd3ff5cb0b2b1b966a"
+    },
+    "fringe309.bin": {
+      "size": 1098060,
+      "sha256": "e358ddfc0acab0be89171cc7bf3ea05aa8eefee47f15bc9405b104b4889a1484"
+    },
+    "front223.bin": {
+      "size": 7864320,
+      "sha256": "dadbf940ce88ec319dbcac9a1852ddda49dcae73bf06cc22b5363fc230e52d27"
+    },
+    "frontier.bin": {
+      "size": 14826942,
+      "sha256": "3a89ca27fbb0116afaf28e66cb10e4498a12407a56d053deb6928b8343a93ba2"
+    },
+    "garden515.json": {
+      "size": 118029,
+      "sha256": "bb90f6697b3927974607cf24b06039e1f08e1e90d29f11258282b80d5e8553e2"
+    },
+    "gardens.bin": {
+      "size": 1668223,
+      "sha256": "1abdf2622a18b27526b3ce724350f6be30c6176978f5089deffe7821357d7fed"
+    },
+    "gardens363.json": {
+      "size": 67613,
+      "sha256": "5324c05be372fe028953e6bbb86a361b6fcd3ace270af8ba0ed2fb1196f0d592"
+    },
+    "gateway404.bin": {
+      "size": 6302628,
+      "sha256": "aeab1e830cb1ac4ac6d07afbf6a7d239872e84e20c1dcc8858eeb6f1538ed899"
+    },
+    "gear.bin": {
+      "size": 99322902,
+      "sha256": "462f53a34b8de5e9f86cd8abd0d4db43a7d345fd48eb55ab8c319108020c1e85"
+    },
+    "glass176.bin": {
+      "size": 1039484,
+      "sha256": "5f9541e6211ccf0558ff568bdea81b206102daa9a3871948cd2837677bf2ac83"
+    },
+    "glass363.bin": {
+      "size": 156448,
+      "sha256": "17c75b172863aa0bb33ac3dabbfb4fe9222a80ba66e762ad9529612d6134d67b"
+    },
+    "granite392.bin": {
+      "size": 2434048,
+      "sha256": "9ebf6f5a23b3d8e47ad4528e1ea9685221d6aaaab3e26742093e349c6d77d418"
+    },
+    "granite_wall_diff_2k.jpg": {
+      "size": 3772384,
+      "sha256": "a7755e7e855630e7ef27c06aba1e97a0d0a92299cd60908a49bcb1074434bc35"
+    },
+    "granite_wall_nor_gl_2k.jpg": {
+      "size": 4443302,
+      "sha256": "2da9fb64bef583ea26b780880be52bde1d731b2b763ea435ecbe67eff85511c2"
+    },
+    "graving.bin": {
+      "size": 909387,
+      "sha256": "f864f0b04b0ef1c5e349f3b7d7d26e3952ceeecc9923b3bc76e3dfc0b262f7a8"
+    },
+    "green.bin": {
+      "size": 297334,
+      "sha256": "896ac1dcb2da17334d94bf4578bafa8ad2f0ace0d6557ea146b92f1171e34e2f"
+    },
+    "green360.json": {
+      "size": 1560,
+      "sha256": "85c3ea7b1fa65cbcb11a712777cab55a158e6449c285c6b16c5dbb5529dd023f"
+    },
+    "green388.json": {
+      "size": 15683,
+      "sha256": "dda6b78bc91f0a53042a2b69f3a2553508763f0cc29979e2f4d2d7d8b2afd933"
+    },
+    "grip233L.bin": {
+      "size": 955520,
+      "sha256": "a29004fef358d2960188d902b5579143ecd88110770210ae9c2c667667b0a1f7"
+    },
+    "grip233L_cover.bin": {
+      "size": 955520,
+      "sha256": "9fc3ce87abb2e84700b6522919cfb3816c78762e258e35e77ec6a0735c5c61a7"
+    },
+    "grip233L_open.bin": {
+      "size": 955520,
+      "sha256": "be8fa7679083f8b605e304a54ee850d6966d5b22e043f35fcfebdf851c6eb52b"
+    },
+    "grip233L_press.bin": {
+      "size": 955520,
+      "sha256": "0446376ba94e539ac6c519e4712dc8d3cac6527106101edc8115a911ab426f61"
+    },
+    "grip233R.bin": {
+      "size": 955520,
+      "sha256": "7d03b1265b390d07967e5b22e6038a6e98de364839b64bcf8b5f5dc9a6e8feea"
+    },
+    "grip233R_cover.bin": {
+      "size": 955520,
+      "sha256": "ef9bbdcf4ada263a9cbf40b32489711acbbaf144706a08b8863c6ac5e2b90194"
+    },
+    "grip233R_open.bin": {
+      "size": 955520,
+      "sha256": "2dc6bf7f373e49c885505ec1780976ab5b9f419167a5b63cd531108ec649d6bc"
+    },
+    "grip233R_press.bin": {
+      "size": 955520,
+      "sha256": "3a548585229fc87ac8591da15886063726d094f9ed986a7015fc857f7e6b00d8"
+    },
+    "grove506.json": {
+      "size": 415134,
+      "sha256": "508d08febdc3bf30614ffe3898be5de1fc84464410ec779399079df52dfd9a3e"
+    },
+    "grovebed506.png": {
+      "size": 4154196,
+      "sha256": "522dfef21032fe181c07cc003fed27ec91d565581c3f4e6afe64c0a303526e9e"
+    },
+    "gust132.bin": {
+      "size": 1048576,
+      "sha256": "df4bd04a409ef33cc539297a254415b4a8baa45613d48b64db511e240733bf37"
+    },
+    "hair230.bin": {
+      "size": 976104,
+      "sha256": "01106fac32644f2df43e8f47daef197e2495284ea9264519a31f26068d95ddbe"
+    },
+    "hair230_water.bin": {
+      "size": 212592,
+      "sha256": "4eed180b528d2527cedc7d2a35bb4ec074c9d9807ca29d37a9f1b23e174b8e7b"
+    },
+    "hall124.bin": {
+      "size": 2239288,
+      "sha256": "d3be0746679fecb26c3e5f0553c39f6e8da86cd717fbcef086b5da353865ab17"
+    },
+    "harbour_span.bin": {
+      "size": 5204560,
+      "sha256": "8b6a5042c7ee2125c3a879c54b6960924a82893e5907523bfb8728fc479a111a"
+    },
+    "harness264.bin": {
+      "size": 1437012,
+      "sha256": "f42315112d6dda95015ad9110cfcec54f95b904d66bf8a5798c8d484f0c06a1d"
+    },
+    "harness264_water.bin": {
+      "size": 398452,
+      "sha256": "04fb2ee158457d88bb15d324fd4d1c9b2cb84ace24d668cb167511e5025177c7"
+    },
+    "hawser.bin": {
+      "size": 1351553,
+      "sha256": "9468843944e73215bd35b1bbe308a911d897d8c9432feeb2ba02203896794e41"
+    },
+    "heads426.bin": {
+      "size": 14891940,
+      "sha256": "08a6351ba55447fde30166a4e5335ba5075734152275624ac879a10ff2b84ae2"
+    },
+    "herringbone_brick_03_diff_2k.jpg": {
+      "size": 4213367,
+      "sha256": "dd7482594f059d55a13ddca11ea61405e232d601cb2e705ff1ef9d32abeb1ca2"
+    },
+    "herringbone_brick_03_nor_gl_1k.jpg": {
+      "size": 982389,
+      "sha256": "488b986058d4bf6eb02ac92670cc8cfa13f8b7cd9e08349113d3d29f33585320"
+    },
+    "herringbone_brick_03_rough_1k.jpg": {
+      "size": 240713,
+      "sha256": "185daac05e5a87123bc15594ce92187e655398b0cf6c234118ea9bfe12808413"
+    },
+    "hick388.bin": {
+      "size": 10826100,
+      "sha256": "5dbc471b06b39536ad331bfe3b7ea8af255a1b891845defe352be60eed998b7b"
+    },
+    "high514.bin": {
+      "size": 1445112,
+      "sha256": "ef3b0ff187d5debf450f79a28824a07c6a0a782e4958b24a2cf6d83220aaade7"
+    },
+    "homeside.bin": {
+      "size": 32650590,
+      "sha256": "34bba791f173316c716811fa663f75d48212174b7af0b80730119e83c16ec80b"
+    },
+    "hydro247.bin": {
+      "size": 13032928,
+      "sha256": "b2f912a2a24b8f57d6bed5653035824c3a0e479be6ecaf6f4be82dde055c5db3"
+    },
+    "hydro247_water.bin": {
+      "size": 1447000,
+      "sha256": "a1268b04f29f66ed3a1f2f604f6d6afbb58719d874453f1e6a85738dbe448eae"
+    },
+    "hydrograph.bin": {
+      "size": 2500436,
+      "sha256": "1e4a32b0aa75c6da2670da9bae5922910fbaa09fb547fd37eafa63e90bb718a2"
+    },
+    "insets.bin": {
+      "size": 7578423,
+      "sha256": "507dd9ffc80dba0c81ac4c20995d3b2a52d53ecb9b7459904a0f2379ce50e729"
+    },
+    "islandings.bin": {
+      "size": 375159,
+      "sha256": "f477ef478f507a475356b1f3b0f2b5455b5793fead15427fb4b1545aff8e8a6c"
+    },
+    "jardin361.json": {
+      "size": 686,
+      "sha256": "5b7a0b77fa276c368a7653aa7a730fb2da9bf827a067aa2bdc2cd8c19ef97fa3"
+    },
+    "jewel.bin": {
+      "size": 1130835,
+      "sha256": "c71093faad609bf6bdac5583913558de2fadebdc44145eaaccd2ec005dc3b98f"
+    },
+    "kite424.bin": {
+      "size": 1409792,
+      "sha256": "84ff18c3b40d817c94e31408a6ef2f63519dd6525423167cadf0e3636a74c7c9"
+    },
+    "knit225.bin": {
+      "size": 4194304,
+      "sha256": "61a5e3c5a44b20dfa90f6b2370ead927291a94435e76ff7184f764684e728c2e"
+    },
+    "ksw378_0.bin": {
+      "size": 1060292,
+      "sha256": "03897b6408cd8ff58fa6087a45dd4fd13a9a76ae84d2042e262a060e820d9c99"
+    },
+    "ksw378_1.bin": {
+      "size": 924884,
+      "sha256": "840a75609effbdd4d65ce93ea5626566a7307d9d25828197334683e6ed2f3c69"
+    },
+    "ksw378_2.bin": {
+      "size": 1465508,
+      "sha256": "fc6d76b4f91b8721137b85b53899310abba607a5194d0c9351c51a4d9265cc34"
+    },
+    "ksw378_3.bin": {
+      "size": 2143892,
+      "sha256": "2c02f54638245882d477faf4d0582d2ef459afa8c31bf928763cb522a2ca9791"
+    },
+    "ksw378_4.bin": {
+      "size": 767060,
+      "sha256": "296d67260647f62b50ac4a0ffd24b5bff2aaea92a6519a4d41160326662289c7"
+    },
+    "lacuna.bin": {
+      "size": 266161,
+      "sha256": "b2e4bd656544333f698af629e6e4a969c4f0cc48f536998ca72187153416c2f7"
+    },
+    "lagoon140.png": {
+      "size": 1544820,
+      "sha256": "95a72a60bb48cbbb540036ee6b916d8ff610c0142e2e23981aab110d76f9d1e6"
+    },
+    "landing213.bin": {
+      "size": 465204,
+      "sha256": "675bd31bfed40203f99c14c0725dd4197f7cf91363ac406c230b70b93b429424"
+    },
+    "landing513.bin": {
+      "size": 1151732,
+      "sha256": "201cbc4a1dc39dfd7e86a6fafd67897e5f15517e5ecc89afea118b70fc3db9ff"
+    },
+    "landings.bin": {
+      "size": 322946,
+      "sha256": "d954c08ca3669f1e66790d213c7c0fe68b76a2b8d3fe7a9ccdc3f244a8296ab0"
+    },
+    "landings377.bin": {
+      "size": 5468036,
+      "sha256": "9360f7e62786236082d6069f18fdd6c0030ee91655e6094d2fd401e10804d6a8"
+    },
+    "lantern.bin": {
+      "size": 337451,
+      "sha256": "0c3d372134f7ff08d43e349aa6b15336a0be35abaa29211c7367abfb85c07a24"
+    },
+    "lantern376.bin": {
+      "size": 16148,
+      "sha256": "26626d71b4fc66ffa9e51dd61bc84931b317876c30e6b770ed1bcb55c7b62445"
+    },
+    "lark425.bin": {
+      "size": 1304120,
+      "sha256": "dcaeec62a545477d9f12aede28638d4ee701e48a5529f5183965e0417aa6775b"
+    },
+    "lattice.bin": {
+      "size": 1123674,
+      "sha256": "e95cf55cd81644e43504046c0eb2a2883e13a10c17cbfb3e2ff366f2d110e1d4"
+    },
+    "lattice391.bin": {
+      "size": 16427340,
+      "sha256": "8eadf42c19e7e25c41e7f7d5638173b54989c611534926f5231a4a55fc5a6015"
+    },
+    "launches.bin": {
+      "size": 433478,
+      "sha256": "5083067f080344876d9899749b1ea8e80bf6d8f5e989a537446d13f19ddef18e"
+    },
+    "leaf357.json": {
+      "size": 13114,
+      "sha256": "00f929e106a06ad45899eb2e7f045ee4735ea4856eac30f086d17b64322b223a"
+    },
+    "leaves.bin": {
+      "size": 16777216,
+      "sha256": "41762c99c695a17101d8a9cf653b0602f38f5f5f045d12f1407a4fe4044e98fc"
+    },
+    "lee359.png": {
+      "size": 46431,
+      "sha256": "5a616f982e6851b71e6fc65ba4f1de67a6188ae2c41c7c498d75afa3f8d183ec"
+    },
+    "lens246.bin": {
+      "size": 305292,
+      "sha256": "fca32c1746fef7cb039a778c81f665309b895cee9c1fc231a93c3f42e2798680"
+    },
+    "lenses13.json": {
+      "size": 52503,
+      "sha256": "cfa017e9999aaf1565ffe220eab922668d64b08b93e7f432b65b086a690fbb03"
+    },
+    "letterpress.bin": {
+      "size": 71571,
+      "sha256": "214ee4a771c6352924d7f9f8d72b7dcd23b66514209d331f3e104bf68e132007"
+    },
+    "lever233L.bin": {
+      "size": 26116,
+      "sha256": "08703eb1de01a3525817aea52dd9c150e5b4839cf731a1a2ad0777a177e54fb1"
+    },
+    "lever233R.bin": {
+      "size": 26116,
+      "sha256": "ce373a52012a91ac7be4b2701e5c3c30058028779729bc2e8c515775dedb15b4"
+    },
+    "lid143.png": {
+      "size": 2142236,
+      "sha256": "30510ee6a64cc8a68157c1804e44c27b577e54c3ac2f3be2991aeb7d94e3f61e"
+    },
+    "light309.bin": {
+      "size": 3099904,
+      "sha256": "d2b8a811049f0a82f1d17fecd00add9146ccdd0fe2d20bd7818e96b49bf9755e"
+    },
+    "lime376.bin": {
+      "size": 12450328,
+      "sha256": "e429dae4f74194a2a2859c25645e646ae888d219d4f5ea9e9e8ac8c231cf8105"
+    },
+    "lime376.json": {
+      "size": 28881,
+      "sha256": "0a2f890a0d4dfd3522cdbaf94dac6281997eeb575bafc95469b54268569c2512"
+    },
+    "line264.bin": {
+      "size": 109692,
+      "sha256": "6bffda071f71b0a3e684e7781f6203e29c9bfb8c679d4fa3397341e07a81ae2f"
+    },
+    "links343.bin": {
+      "size": 6450604,
+      "sha256": "80b3f68772453ef1fa8844bade7683c12939cced64ed5f45e8c5705f43603692"
+    },
+    "linley.bin": {
+      "size": 368660,
+      "sha256": "9718833cc509b0bc77e3391bb95eb207cf28993a9686fe5a1ff0959e0fd7b9db"
+    },
+    "lodges.bin": {
+      "size": 2425832,
+      "sha256": "d4f80351cb225a63ab958926f635c733f65b26a1f0c4f85a283e6de0ef878475"
+    },
+    "longueville.bin": {
+      "size": 588456,
+      "sha256": "d83542ba67299761a387e1a1f7e5b50e212dd5731e7c6a685ac696e91c170837"
+    },
+    "loops262.bin": {
+      "size": 439988,
+      "sha256": "b38d01898b33c93e9420f2a32d73207de1f3ee43bf6f490248dd55a12dcd6510"
+    },
+    "loops262_water.bin": {
+      "size": 121980,
+      "sha256": "5968e77247bcee721ae4768e35a40d5945c567647d57d7f0b65bef20162ebfa5"
+    },
+    "low355.json": {
+      "size": 2741,
+      "sha256": "cc96055c298065732e0f5fa7ba1b51b760e44b6656e6c0ffafaec20f46e1cd52"
+    },
+    "lower408.bin": {
+      "size": 6649836,
+      "sha256": "44c858a9c44f443f6d6df81a57937695390339c392f5bd9e3fae4da76107f961"
+    },
+    "lower408green.json": {
+      "size": 4578,
+      "sha256": "01253a3d4ed4bc3f32e4572207af14bd12645d3caac3ced36d3128d6bd594da0"
+    },
+    "lumiere361.bin": {
+      "size": 2670764,
+      "sha256": "cfce63dce5c78c363d37ab82556d955aa897739d31fbe6726b69a6227feddbf7"
+    },
+    "mangrove.bin": {
+      "size": 934612,
+      "sha256": "55207f4ac3fe0e4531f1bd3b25f953536af78fd0760929d8ad4c33eb20d87a6c"
+    },
+    "marina.bin": {
+      "size": 1036800,
+      "sha256": "cf90310812d09c4ed92ee854d7897b3c53c35a15d8f7379cc1c718080e136981"
+    },
+    "marinabays.json": {
+      "size": 82310,
+      "sha256": "461c45a6bb74d18cac2b37d3447494a9a4680a78ed4cb81142ecda95ad9addea"
+    },
+    "marinas.json": {
+      "size": 79617,
+      "sha256": "1666d2890f7f91fd5e7e7411e0519f6c2e553f6bd65e20fe25f413be50c3a7fc"
+    },
+    "mariners.bin": {
+      "size": 1209935,
+      "sha256": "878d99c528381169c11a8b89d055ea7f9ddfc5734023400b109d73ce95a516f5"
+    },
+    "marquees.png": {
+      "size": 4038204,
+      "sha256": "1b037bb79297e1033cd49f68b0792d61c94fda95f93277ea315085d3d94e79a8"
+    },
+    "metal_plate_02_diff_2k.jpg": {
+      "size": 2604239,
+      "sha256": "2bf77bbcf18c862bf1e1501d1953ce9d511e80df6305b46e2f38b788bd37b581"
+    },
+    "metal_plate_02_nor_gl_2k.jpg": {
+      "size": 565185,
+      "sha256": "1da6ddb0f455d53636754b3b629942e6aec2f77fafaf6a53cee102ec107854c1"
+    },
+    "mossy_sandstone_diff_2k.jpg": {
+      "size": 2968054,
+      "sha256": "f35f783253d4e24d3b68cb8300d0993f6c9bc02cc0d8f9c41591b60e393e76b6"
+    },
+    "mossy_sandstone_nor_gl_2k.jpg": {
+      "size": 4249813,
+      "sha256": "faa47c09cc35a8df1edcaf45d68cb3dd228fb19bc7d9b985c994cb25aedde191"
+    },
+    "murray366.bin": {
+      "size": 6610240,
+      "sha256": "b4c478bbc5eb4566682c270ffc27cdf8a4deb7e1f054e79693357ce9c2936738"
+    },
+    "murray433.bin": {
+      "size": 7006560,
+      "sha256": "66a058b31c857cf88bde8f2f1656e9347f1ebc20aaf0b7e9f2dc443bea8b2c19"
+    },
+    "museum367.bin": {
+      "size": 4936544,
+      "sha256": "f3fc01fd9009d67765e3d80a18f59ad480c09b2e5d902ce939a6b8ffe611a17d"
+    },
+    "navy014.bin": {
+      "size": 372300,
+      "sha256": "a8bec792bfc594eb35bd8392bb8d2a85e90f0d02f16e2027941b6c0c8b6652eb"
+    },
+    "neap559.hdr": {
+      "size": 5003360,
+      "sha256": "e06e7f63d48dbe86a5f5a7f987920fa87fd1bfc9de017ce74ce91617b33161c1"
+    },
+    "nest514.json": {
+      "size": 5535,
+      "sha256": "f42f8a3ebc6a9c6474b1277e8e81bdccb8180bab92d33b51516f7ed154e68a00"
+    },
+    "old_sandstone_02_diff_2k.jpg": {
+      "size": 3149934,
+      "sha256": "6cb1d16af8cbcfccc72e1466e3f288f1e74a8befb1281460b8520ab754becb0a"
+    },
+    "old_sandstone_02_nor_gl_2k.jpg": {
+      "size": 4060255,
+      "sha256": "79a498bba79483ce16d2d7271bf2e120a069fd6829bc0e0f38fe8ed1ce681a75"
+    },
+    "opt398.bin": {
+      "size": 5074556,
+      "sha256": "53406b47fbba53cf641bd02ed0431927d0b7815475d8d06a9ae077dbc998cfe7"
+    },
+    "opt398green.json": {
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "oriel.bin": {
+      "size": 1303174,
+      "sha256": "6fb8678dae8201c7dcec84f7d5edf7819985d994b5572717c00eddb2f077cbb9"
+    },
+    "outcrop149.bin": {
+      "size": 979692,
+      "sha256": "be6126902ead0e1c19b7d14417d3d66ac2dfbdb560ef96ecd0e069c0b7a2da41"
+    },
+    "outcrops.bin": {
+      "size": 23363705,
+      "sha256": "8987c96396de1f7e8963b5a02497f3c367117a712feb5cdc63b030a28cd30414"
+    },
+    "outer156.bin": {
+      "size": 4620768,
+      "sha256": "27207846a44c590cb8f762b8319e5b011c30bdb1adaeae41ea48254e7e7ff485"
+    },
+    "outer169.bin": {
+      "size": 1581632,
+      "sha256": "4b01b2c2444a53d88ca31d6840998f9b186da0b206f75d8d13abad64b43f925f"
+    },
+    "outlet.bin": {
+      "size": 467751,
+      "sha256": "b0450de860ea1e0769e57907e2db2e95de294da9700e712d1f090be3b13050f6"
+    },
+    "pace.bin": {
+      "size": 9030616,
+      "sha256": "b8c16c5fc368628d3b1cdbfcd53f08a4af46d6a3155d88e0e0e768c541225752"
+    },
+    "pale410.hdr": {
+      "size": 10023376,
+      "sha256": "1f4385b21404ed6bf2f3c3badd01d5174f542f159f70367ea97f3068a1b75f94"
+    },
+    "palms410.bin": {
+      "size": 7748648,
+      "sha256": "1a6f3306c03a5e0632e821234cd155f4930541a93e288328e8bcc531efcbc382"
+    },
+    "palms410green.json": {
+      "size": 7470,
+      "sha256": "b308491fb4a1ceca5735f5e35515ef915c43cac74f8799da423ab17f87075108"
+    },
+    "panels145.bin": {
+      "size": 27962180,
+      "sha256": "f1a3857780b184eb3e4c1cd3793a174dce9d8bfd7e40f3f19440b2df3dee3446"
+    },
+    "parabola.bin": {
+      "size": 1057933,
+      "sha256": "25fe1659a40199b924ac129ae52b9db82df64a7d45b085f2ba957e70f3faf0ac"
+    },
+    "park356.bin": {
+      "size": 4723484,
+      "sha256": "77afe49e3dc6ff447247c50d168a4351f0595981f0490ad950dfc7de3eb9cf43"
+    },
+    "park395.bin": {
+      "size": 5186104,
+      "sha256": "d5b31a06b439891f213711220d6f2034944eed70ab82859e1d4cf0b2a13cb5d2"
+    },
+    "park395green.json": {
+      "size": 570,
+      "sha256": "aaefc22ae609037aa7bb4652cf649abcd7871d82d70c6316d2d6cdaa37759a5d"
+    },
+    "park512.bin": {
+      "size": 2876728,
+      "sha256": "7ccdb4d2eb52fc102b7ad381c740a1fd8fec53b9ba77dfa123406486629cac8c"
+    },
+    "parkland.bin": {
+      "size": 710828,
+      "sha256": "facf4b82b71ef0937ff759f076218334bd41958a5017768489cc897d5b8a4210"
+    },
+    "part287.bin": {
+      "size": 3544196,
+      "sha256": "9b9bc42381d607273869bb8a2282e58893be05d00d370f749bd754fde94cfe32"
+    },
+    "passage.bin": {
+      "size": 588832,
+      "sha256": "3058c291f092a98cc9dc5834d420f483374977b8d42012f396f1866fbcc4b862"
+    },
+    "passage414.json": {
+      "size": 63711,
+      "sha256": "054af1a1a7ac55b41a86a6a2d8949731732d411980c398a9243a278917cc617b"
+    },
+    "passengers.png": {
+      "size": 4415673,
+      "sha256": "8ad48f00ec26bc6b3162288de3877b9e0640f0ff1c0297466ec7b7d0b41e2f8c"
+    },
+    "paths66.json": {
+      "size": 1779,
+      "sha256": "0d09a9b0eceea6aa1628017b49fa6b54d0831ac0c3a33061df2ce46e52b94b78"
+    },
+    "pavilions.bin": {
+      "size": 11037166,
+      "sha256": "16aa0924892606e04daa71704db9c392b0f750158e52bd66151f758f5ec43cdb"
+    },
+    "pennants.png": {
+      "size": 745734,
+      "sha256": "4fe831042528b52c868285ad25c3028e525e25731ec8d63c260dd0fb789ac69a"
+    },
+    "pfd232.bin": {
+      "size": 2761228,
+      "sha256": "74b2c04d3593e70c20c4b6b786e3e88afdb9281190917f7ac0ff7162e4ae27c5"
+    },
+    "pfd232_water.bin": {
+      "size": 666420,
+      "sha256": "d31c80deffe1538c77ebdc5a563a7202eda0336a7d7c89620f4904e235f3dd8e"
+    },
+    "pilasters.bin": {
+      "size": 720408,
+      "sha256": "6ee5205bf69994ab9b239a97c2de89869d77560f0ad574837795c45b77c2089e"
+    },
+    "pilings.bin": {
+      "size": 309728,
+      "sha256": "ffc39c939f5b6d09e3ae5569252769d150a8537b6c972b442026ae9f31621af7"
+    },
+    "places.bin": {
+      "size": 4048290,
+      "sha256": "8416c24021a74b9d1eef050c546a6a0dc337f84561ef2f597e5c2dd41e3a547d"
+    },
+    "places.json": {
+      "size": 3571,
+      "sha256": "a1dca519bdba7b6e6d9852a234c36b22446eff9e8d948a229084834e9c8f9d71"
+    },
+    "podium.bin": {
+      "size": 771507,
+      "sha256": "8820cb78d1797fab921c4ea8aabc16e823fd3834a4659cf7d2c7fb8115b45406"
+    },
+    "point151.bin": {
+      "size": 1726332,
+      "sha256": "35546fa784f5017fab2720492eefe3e109ca5c157de704f5277d1e8cd2396a3e"
+    },
+    "pont.bin": {
+      "size": 478198,
+      "sha256": "773f06d816e4e91caa49dcaa9570a0875fa2072bf56af9ee7ae2d1b3f13789f0"
+    },
+    "pontoon358.bin": {
+      "size": 1349068,
+      "sha256": "fa27e0a010fc38bb1a7e7240e80044bd11b25030f853c45b19ea372a74070e6b"
+    },
+    "pontoons.bin": {
+      "size": 12386062,
+      "sha256": "b10c27a45a4145139c8be30b604527200169c41764c4cf3846da499f07c51822"
+    },
+    "porcelain172.bin": {
+      "size": 1646740,
+      "sha256": "bd8dda8093fb011de3236d2615bb41882498e501188834f3a5ace158435a1aa8"
+    },
+    "portrait236.png": {
+      "size": 2519554,
+      "sha256": "9930ba35cb4fb8f56452ed05f843d7bec34350ab357179c9a2d883786eda9e26"
+    },
+    "prints.jpg": {
+      "size": 2075749,
+      "sha256": "283924ea577b209604b3c73ba91be657c4907bc2022b0723f1bcd24039b809a9"
+    },
+    "privet.bin": {
+      "size": 1691440,
+      "sha256": "b8c150aa6914d68dfd16cd158d64705e7b3bab6c64b8de5f8dd233d04e471489"
+    },
+    "promenades.bin": {
+      "size": 1081721,
+      "sha256": "dd2927e85f05bb4b47344552dc9831393c651b129eeebfb330932797b61e7f3f"
+    },
+    "quarter403.bin": {
+      "size": 6293296,
+      "sha256": "3139cbade1abf7a2fbec1387fe23acfe766969e3a623aa6fc31ffb5f2fbe0d1d"
+    },
+    "quay397.bin": {
+      "size": 3435728,
+      "sha256": "b1e056e8e3117880da92833f3552a704e7f50d532c23637f0ac032421354328e"
+    },
+    "quay397green.json": {
+      "size": 462,
+      "sha256": "4c857e51553b2afdf482f3a71d87e84de6c9184cd6a1c51eaf4f982ca1085703"
+    },
+    "quay415.json": {
+      "size": 853,
+      "sha256": "50dfea1ce9591377d2385804094d003f0cb2e5366c93cb8e7e8cc8d0332aad94"
+    },
+    "quay444.bin": {
+      "size": 17396496,
+      "sha256": "f62e9a2c2528bf12b0e7bbf7538a5e19e81cad7274e6f42ea5c029bdab38f973"
+    },
+    "quay507.bin": {
+      "size": 3177938,
+      "sha256": "db177b005d9c3d7529ede92dd4eec44be5e77d7e897cc6a22edea3c8174424bb"
+    },
+    "quay516.bin": {
+      "size": 1393887,
+      "sha256": "3bf106bc1bcf8e397b13154698f020d42c9e035f7cdf71cd238bdaf2606b3442"
+    },
+    "quay730.bin": {
+      "size": 3758553,
+      "sha256": "9a294bef3ac69dee73c14a8bbfad691cce7ba155cf2d8909eade3a8044e60bbc"
+    },
+    "quays347.bin": {
+      "size": 3264184,
+      "sha256": "b80456b9c10d928d6ceab8cd39cc3c14a1cf7ac9e64cdbd527cf2214fc0cfa0f"
+    },
+    "raceway.bin": {
+      "size": 652578,
+      "sha256": "c5811989fa6abe968b73b431e8ba880fa571896dd0a77a1ed5d16d39b58c064a"
+    },
+    "radar339.bin": {
+      "size": 37748736,
+      "sha256": "5f075d5fe5b88f25764e2d9f8fd765a2cddc7e480bb9e1663afe167cd96baa2d"
+    },
+    "raft.bin": {
+      "size": 12250625,
+      "sha256": "fa7666af2c76a67a883383366b62ffc9b7b7dab0d5c8856fa8f1aca64a5528fc"
+    },
+    "rain225.bin": {
+      "size": 4194304,
+      "sha256": "50ad101052eb4d9d53d44efafb8cf9a5cf798f6e1edfe31d5cf5df277d78f5cc"
+    },
+    "ramp374.json": {
+      "size": 7606,
+      "sha256": "539dd9c430d6ffc9c59dd0388c21d740ca61ac53ccf2bf07518606f1a4f93ff1"
+    },
+    "red_brick_03_diff_2k.jpg": {
+      "size": 2969950,
+      "sha256": "c37ef11bb94a533d1c758c5c7d7199264e90f19b23946766c7c59aa189c11ff6"
+    },
+    "red_sandstone_tiles_diff_2k.jpg": {
+      "size": 2358594,
+      "sha256": "a202e72855432e746b850213dd02ae3441c34917f1c8f1a8fbad608e303cd72f"
+    },
+    "red_sandstone_tiles_nor_gl_2k.jpg": {
+      "size": 3157901,
+      "sha256": "cb9b8457239b43c618fb715d978f4026a9edfb3074e9ec3ee10e93a1eae4e79f"
+    },
+    "red_sandstone_tiles_rough_2k.jpg": {
+      "size": 979648,
+      "sha256": "7a8fc00de82a259d0b0e9a55e4b2d58bfab03005490870e5f04bcd35f0409158"
+    },
+    "regatta.bin": {
+      "size": 8209208,
+      "sha256": "c9f5865ea92aa9516624dc506e0b829570b780771f8f28ee9b185330d9c1b83a"
+    },
+    "relics.bin": {
+      "size": 707071,
+      "sha256": "1f021a244e9245023296f501f03e0a6a3995758a9d414150c9dc4df95a6edf7e"
+    },
+    "returnlight.bin": {
+      "size": 21832308,
+      "sha256": "2a434d3d7ff7d9aba30b12f79b53083ff7ffc76dcf85b6d649e8eefb30ff7280"
+    },
+    "revetments.bin": {
+      "size": 7981072,
+      "sha256": "f10fe32fff2eef9b33c87172bbfccede573f2a3908a0a64eae30295f183cbab1"
+    },
+    "ribbon354.bin": {
+      "size": 7961760,
+      "sha256": "4615231265c5e444593aeb0fb49711f4c6924e1355fb26f5b5a4958c4fd07515"
+    },
+    "ride543.bin": {
+      "size": 26801952,
+      "sha256": "0d6b22f2cf6458debbe756c20c50fc9b98a69ed27d3db11cd8613c242a10ba94"
+    },
+    "ride543.json": {
+      "size": 5492,
+      "sha256": "2df123da7f617c61c24ebe3fbe88ba05c68475509f990bf12fa0b82813465d3b"
+    },
+    "rigging438.bin": {
+      "size": 3561384,
+      "sha256": "b5e7a2dea18c430bbbf36f583d1f370cd8d9a3575085299e2c353d7c92ff7a72"
+    },
+    "ripline.bin": {
+      "size": 2627927,
+      "sha256": "6c9f21d298cdad9388eb86e430b4660f32d01aaa184d64362cbb354cada2fb49"
+    },
+    "ripples.bin": {
+      "size": 2359296,
+      "sha256": "92ed3f1693c455888ae9a1b88f3fb621320cbc7dc3736599a50ed570a44e8c6d"
+    },
+    "riprap381.bin": {
+      "size": 23752092,
+      "sha256": "4b7dbec52bc5e178ac580528459d3cb2cdcd9b6bf80a18f2a927d8161e097055"
+    },
+    "rivendell.bin": {
+      "size": 794110,
+      "sha256": "79a419f325355b038a111507434dc3791197548b8e123c1652a0b1b17ffe6328"
+    },
+    "river347.bin": {
+      "size": 632608,
+      "sha256": "69d8cab55de72db1c4b55839c7b637702967f34a0a143c76506591f422a34554"
+    },
+    "river429.bin": {
+      "size": 541540,
+      "sha256": "045625f1e0055173f8129e61c07ede89e4d32d218ffc2a9baefae8bff2ccfb02"
+    },
+    "rivergate.bin": {
+      "size": 353295,
+      "sha256": "30f3e5c69d2c3f233ca80982c59688a74aa56bcf3d40b2476e0024e38d2dc74d"
+    },
+    "riverland.png": {
+      "size": 15610967,
+      "sha256": "246e9115b3b82a2800ece0e1e015ce049888f2f72b046c8dab3ddb68e78f8078"
+    },
+    "riverside.bin": {
+      "size": 321420,
+      "sha256": "d02a0c624fcf79fc75ab6f856d75bc225a4660ea3add486d7b0e10a570e87808"
+    },
+    "rock_face_03_diff_2k.jpg": {
+      "size": 3814362,
+      "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+    },
+    "rock_face_03_nor_2k.jpg": {
+      "size": 4473242,
+      "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+    },
+    "rock_pitted_mossy_diff_1k.jpg": {
+      "size": 1087680,
+      "sha256": "afc60b7dee7c161c12a9fb3fffee2c118f1fe47aa1f1e21e4670180bbf29de3c"
+    },
+    "rock_pitted_mossy_nor_gl_1k.jpg": {
+      "size": 1137508,
+      "sha256": "070501836252ec7a7c2193531095fe4d442b649b9374361500183c3ed832f2fb"
+    },
+    "roof131.bin": {
+      "size": 1412200,
+      "sha256": "f2b1cc98684ec0c61ebb5a71b8b6b918cb324068e7f4aba9cd7d53f71fbd2efe"
+    },
+    "roof387.json": {
+      "size": 12115,
+      "sha256": "73b6170e8e58dc1af6ca3277336914f393e3f37adfdca3aa19ea058bdfaba7ce"
+    },
+    "roof_tiles_diff_2k.jpg": {
+      "size": 4415733,
+      "sha256": "3b09b333e68460beb2a127216f393da4806063e4d330617817f9deb762909f13"
+    },
+    "roofline.png": {
+      "size": 26343803,
+      "sha256": "4cf4a91de0b0af638e95032361eaeed36b6c3c5015da6a62219139af12de63d2"
+    },
+    "rooms364.jpg": {
+      "size": 899527,
+      "sha256": "925214752d97613561bd5eb06cff5b635966c9d3fe8988b4eea45fd4bfb4cd65"
+    },
+    "roots274.bin": {
+      "size": 197424,
+      "sha256": "4f63b8bed312ff5a9cef05e1ea46e51f78ac206d65694647420d9c8a8f01e75a"
+    },
+    "rowers.bin": {
+      "size": 261430,
+      "sha256": "c0ca6063c4b0f3c2a7f1ba06fd8d64eb36fdf3377563c32bf934857133a32834"
+    },
+    "running_depth.bin": {
+      "size": 20488002,
+      "sha256": "0321611d747b0d2e5cc2aed30784992bf3895d3a69ebeb0830cf6cbbc4fe8708"
+    },
+    "rusty_painted_metal_diff_2k.jpg": {
+      "size": 1930544,
+      "sha256": "883118fafabb56304f9e33ea2da3c183379b1c1b1c5a4702fdc335b0cf84614f"
+    },
+    "sail263.bin": {
+      "size": 912844,
+      "sha256": "b36afe95587cae4f3e3a0b9837766e701ae2d1074b05166148dfa292cb248792"
+    },
+    "sail263_water.bin": {
+      "size": 226572,
+      "sha256": "e2d65b7ec19b372920a9d8c8f4fbe688a200b96bcc1e277fb81952deceb5df04"
+    },
+    "salt479.bin": {
+      "size": 9507340,
+      "sha256": "5d5ca09b24f8b9fbb8d6c1b0814ffb4a252905b21931831b7b4d3d46176028bd"
+    },
+    "sand183.png": {
+      "size": 44070,
+      "sha256": "5245002118de8751c65f868d3d1d98eb7bb32e13a80d9525596b86816e0b07a1"
+    },
+    "sandstone_blocks_04_diff_1k.jpg": {
+      "size": 499843,
+      "sha256": "a1399a26a60b5024a832c8dd0f1a27bc7ad6c4d06fd60143d803ff6d93b778ed"
+    },
+    "sandstone_blocks_04_nor.jpg": {
+      "size": 602750,
+      "sha256": "4acdd23064d6fc7e31a5512d96adb21880f58899d100a01fd9fd62af61efe6d0"
+    },
+    "score414.mp3": {
+      "size": 2401965,
+      "sha256": "e147051bd0ec5d6fd8f02e92ba2bf4e7eccc4c0969bbf18913d286f2ddda0c5e"
+    },
+    "screen207.png": {
+      "size": 10760099,
+      "sha256": "d6ff391414956377da78b709b52e2e416aeef82126ef2c72f1c53003ed4a2b8e"
+    },
+    "seabed.png": {
+      "size": 3600320,
+      "sha256": "e370974b574dd688099f22138ef14b15653f1b57bf261eef0e3ab85781673ec6"
+    },
+    "seafoam135.bin": {
+      "size": 16777216,
+      "sha256": "f63513ae287f3ef197902e8478ff1ea3e120f15d5dac87a599dfc309ecb0546b"
+    },
+    "seal232.bin": {
+      "size": 190836,
+      "sha256": "f72101988f8828a0240ce8719c9524074ff4d1cad2bca27a6fd277ed65a8934d"
+    },
+    "service522.bin": {
+      "size": 372720,
+      "sha256": "f2c8cb6804336c6f7f91abb6afa5a99382e1dec53d277e6bc88d722e40d6daf3"
+    },
+    "service522.json": {
+      "size": 1640,
+      "sha256": "5565e62730cbe746621eb151d76b85e837e63777e10071a47207d8f87b3b62c0"
+    },
+    "shadow125.bin": {
+      "size": 10005932,
+      "sha256": "07ddc1fa22e7dff3e54d83b783fb24adf9d31b764ddc94244a2a8b32d2fe242b"
+    },
+    "shallows.png": {
+      "size": 2239100,
+      "sha256": "98bb17dfc55da182e2b3085deb946573a49ec91f02afe7c9e9c2158a021b8b4d"
+    },
+    "sheds386.bin": {
+      "size": 11149832,
+      "sha256": "6ded30ccb7aec8ae2285cedba5591b7491b16414cedb5be9cac295f61847dc15"
+    },
+    "shelf149.jpg": {
+      "size": 2760985,
+      "sha256": "71969f98c23e0061e13804879c7b1955bd2cbbb43193065f72b7f4015dee4138"
+    },
+    "shelf149_n.jpg": {
+      "size": 4651001,
+      "sha256": "cd2090efca0ec0faa94d67bd1c1e188b6452910d67a756244ef91fc19066b56d"
+    },
+    "shelter.json": {
+      "size": 1062,
+      "sha256": "f76088d435215f0dd8636bdecd76283c4bbc35a76b3c3d98dc4b5c9ffc84e11e"
+    },
+    "shelves.bin": {
+      "size": 169204,
+      "sha256": "19827e287e4a99c461ccd454e1437c734405f4e7b8e176153dea9b74bf6a161e"
+    },
+    "shelves149.bin": {
+      "size": 531956,
+      "sha256": "a6e8a434ae43929ac31e3753f664ea26d5e4555409ff1f01c8e39fd49ed3d295"
+    },
+    "shields367.bin": {
+      "size": 356,
+      "sha256": "a4306a1f5e1e68a5c6fb725421d7cb4985c1dac796c09f1a2393229980c3844a"
+    },
+    "shingle.bin": {
+      "size": 9902084,
+      "sha256": "50f76f738c65f306938c78eb2694f043fc6118f5d47c047825ded68eb7f88d87"
+    },
+    "shingle.json": {
+      "size": 2152,
+      "sha256": "9c5946e4a350917126443170ca005fecafec4d250f3989d80d0554c84575beeb"
+    },
+    "shipping157.bin": {
+      "size": 41620,
+      "sha256": "06b46a4658e133191724a24a3dfa15a2b7c9c44e244b8e85c8f3787a280d6513"
+    },
+    "shipyard.bin": {
+      "size": 1485405,
+      "sha256": "4f38fbaef689d216b285d776c2bb9e9f3631c0f0711f2fb761ccb19aad6029f0"
+    },
+    "shore.bin": {
+      "size": 20488002,
+      "sha256": "ec2f299b04cc23ae5c6675c39c3bc1930d50e8d28524f6822760ec98044e1a6e"
+    },
+    "shoreviews.bin": {
+      "size": 35523038,
+      "sha256": "c9eea5f764c4af08bde6aa13ca35e6bb204c3ed03155cf548427661daa997ede"
+    },
+    "shoreviews.json": {
+      "size": 158815,
+      "sha256": "3dfd6408407d9422925b421f0b683e04c856186b9bf5c628110284728581d47a"
+    },
+    "signal.png": {
+      "size": 790752,
+      "sha256": "bfdcf1eaf65147a43497d89cc3d7b25987bd00e5c65fb7a878117b482462a2f2"
+    },
+    "silk283.bin": {
+      "size": 13389420,
+      "sha256": "9692548af55836a11cbd93488732a20bd8832c8889c7d103e31488f04324b6e7"
+    },
+    "sill.bin": {
+      "size": 229344,
+      "sha256": "75c11a027fb91e0f28bce17ee9cbcefce044e78f755c1861c191312fa8879fb7"
+    },
+    "silver411.bin": {
+      "size": 106076,
+      "sha256": "b2c23035b510f999718d5424bb1b8105d90fef7a41c3b61857a04f161c69d57d"
+    },
+    "site154.bin": {
+      "size": 6008740,
+      "sha256": "d02d428e0cae7083d7f6012e437a4d6aca0658401e3c8aa41b89a9a99e1c7154"
+    },
+    "skin229.bin": {
+      "size": 3871984,
+      "sha256": "bb49e3154fa4c326ee71e0eb0e3fd84f76a4ec6b334244733ee4feadb39b80dc"
+    },
+    "slant410.hdr": {
+      "size": 10471368,
+      "sha256": "d894a4f1873a48b3326b1cbf162166a4673b3fb2a8b4bd110d2c0e6b59ddead5"
+    },
+    "slope515.bin": {
+      "size": 10049284,
+      "sha256": "2c5b62b7bef1cee292fcfe5192e465ad154f7bc125124870d5d2be3dee1e0ccc"
+    },
+    "solar_balmain.png": {
+      "size": 159252,
+      "sha256": "0bcfec2278f295b03f01d28b0143233bb482585f600fd51b288f7325c24ab9c9"
+    },
+    "solar_balmoral.png": {
+      "size": 17777,
+      "sha256": "23cece81e79720281bba019e7fe3d1676b8f681922586e040b4f2ed7f87d43e6"
+    },
+    "solar_baths.png": {
+      "size": 166574,
+      "sha256": "45e15625dc5f5ddd2a2d8590922529a3fbedc8345441a2201175c6ad00e2e31c"
+    },
+    "solar_booraghee.png": {
+      "size": 42002,
+      "sha256": "d2139f988a93b4aaf5854af0b9dacf9e014255d06c32e92e73099d4d7238c16b"
+    },
+    "solar_classics.png": {
+      "size": 59083,
+      "sha256": "2a59c4ef54bb88cb0d9fbad066d9e872946e994fc28a707fd69dbd81c3df5e68"
+    },
+    "solar_corso.png": {
+      "size": 47422,
+      "sha256": "813f9e4e552bc559f72a80543ce3bc542607f0cdc4bb31b58ceb97ce26e12319"
+    },
+    "solar_dalbora.png": {
+      "size": 20534,
+      "sha256": "5c6e980992f694cd6152f85ef99e59e9cfe20530b9a561a58e55d16a310553c8"
+    },
+    "solar_denison.png": {
+      "size": 71162,
+      "sha256": "28a1f6a4a0ad8cacbc0ff2e5c8a663dd560ea3bb925672e81be89be7ed01ef27"
+    },
+    "solar_fairlight.png": {
+      "size": 18453,
+      "sha256": "227c18aac561eeb2ce3e16c38e45ae2eb9ba70ddedd8286baee770f6d294d305"
+    },
+    "solar_gardens.png": {
+      "size": 136754,
+      "sha256": "0d9f5b3bddd3ef348b6add39fefb8f75ce923a7fcf12eed96be4b8ecd1fbfb76"
+    },
+    "solar_green.png": {
+      "size": 28996,
+      "sha256": "f6d10e00b9bb5590b321e42faf27f7397392129e0954a7fbb63794124b759f5f"
+    },
+    "solar_linley.png": {
+      "size": 17035,
+      "sha256": "f2147a272038a3cb0212d933ce2293acf9eac5821860e3a7518e2f7fe7836fbf"
+    },
+    "solar_longueville.png": {
+      "size": 34300,
+      "sha256": "b087b55daae85b1b10cb17abc94e7ddedac03a321cc088e7da77f22ac5f96fa2"
+    },
+    "solar_outlet.png": {
+      "size": 97579,
+      "sha256": "a92029ac8e2b993d90757bf5b89d94ed1f0ea3722afddab517dd4ee04617ed6e"
+    },
+    "solar_parkland.png": {
+      "size": 54629,
+      "sha256": "446e642f3656ad3362a6187f5b26d75fddaa840db869eb9ecdc3773d4da30411"
+    },
+    "solar_pont.png": {
+      "size": 132241,
+      "sha256": "86136c6b822b7823a210e97f7c71d19adf297920505a59585ca344a2af2416cb"
+    },
+    "solar_raceway.png": {
+      "size": 33129,
+      "sha256": "b47a08e948dae0465894295dde42dcf144ff12299816b3bc8311ad4f0707ec26"
+    },
+    "solar_relics.png": {
+      "size": 38953,
+      "sha256": "8bd0b60e09fb5eb2dbf85411af365fa7e950933f71d3aaa88eea6435adf512d7"
+    },
+    "solar_rivendell.png": {
+      "size": 102492,
+      "sha256": "0850f1a0c05176d6792138ea72160b4fa6c5273db506a84ca34f208686d12206"
+    },
+    "solar_riverside.png": {
+      "size": 23773,
+      "sha256": "22e0cf8876bd6d7dcba5857c5fc1aea2010d7fc5ad3d0aa56931d06b3c4825a1"
+    },
+    "solar_shipyard.png": {
+      "size": 468728,
+      "sha256": "14c84d3f97d3ea4a300fbbd632b665e25a56db05cbc9187c431cbb42cc51e03d"
+    },
+    "solar_spring.png": {
+      "size": 157175,
+      "sha256": "0007c7dfd9bd03bf9548432d864ba2fc85c5d127e378fa675f6b27b890d737f7"
+    },
+    "span351.bin": {
+      "size": 17389216,
+      "sha256": "a4eba5699fedf0979bce7ceb04b7712e9f334c868cbf204449a36a88d5d398f8"
+    },
+    "spar263.bin": {
+      "size": 2488484,
+      "sha256": "f1b3e1ee855f567bbf2f40cd5df2f75428cd57ad4cb8718213bb8f3e8c39927c"
+    },
+    "spar263_water.bin": {
+      "size": 502708,
+      "sha256": "6e18253b0c33d6bfad6c6c0357e090cdc4ddd3a71e7c8ff94fdca7cae9695713"
+    },
+    "sprig0.jpg": {
+      "size": 481841,
+      "sha256": "3cadc7aba46d3aabbd7d6d2b1d04aa32e2a7da0bc87c2d38ef3cb1ee42cb03ec"
+    },
+    "sprig0.png": {
+      "size": 79069,
+      "sha256": "daef00278879a024fd05216aaa1376067a5f25f1b911d08d9bbdc50fda4a0d66"
+    },
+    "sprig1.jpg": {
+      "size": 315705,
+      "sha256": "a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029"
+    },
+    "sprig1.png": {
+      "size": 114589,
+      "sha256": "ea3c64284c7ebdeedf484d2d816eae92825ec526140c3bb83859ddc7a64001f9"
+    },
+    "sprig2.jpg": {
+      "size": 395120,
+      "sha256": "9956eff294034d70516d867e9668428a23d782feb3d4c34061dce5e44bacd5a8"
+    },
+    "sprig2.png": {
+      "size": 91741,
+      "sha256": "5c2c31bac311051db77443e1780078403c2df0a832c40fe6ed7bcd982695cdf0"
+    },
+    "sprig3.jpg": {
+      "size": 373350,
+      "sha256": "0b0fa0a474753d13f3093858cea79d0de05da1e6a0c5d6e181cd351080980b6c"
+    },
+    "sprig3.png": {
+      "size": 42906,
+      "sha256": "6ddd60dcdbdcf55d7258ae747866f68f5acc9d88a7735c9eb05b02d6dec527e3"
+    },
+    "sprig479.bin": {
+      "size": 1460236,
+      "sha256": "870f42fa1f532dc4bcb0699e5adafd43ac3d9db515becb6705c3cce5f3b17a0d"
+    },
+    "spring.bin": {
+      "size": 1040538,
+      "sha256": "57c74bbf57deb5b93a7ca2de2dc8ba3dc66d32793bdf9fe9fa1b0ff8d6ad0543"
+    },
+    "squall559.hdr": {
+      "size": 16949123,
+      "sha256": "717958e9dfd092fcead82ff4691f3d615088803dd1888bb638ba948669021140"
+    },
+    "standards.png": {
+      "size": 34965,
+      "sha256": "fadbafe6b7578e944bba76a0b58eabeac17cc6cd8c52b3da66862c9339328b1f"
+    },
+    "start415.png": {
+      "size": 15298,
+      "sha256": "96de87774f9b5d9622f95a2d4595cf5cb79a7cf5ba1e9446e01f699c4e44fbb1"
+    },
+    "stern424.bin": {
+      "size": 954944,
+      "sha256": "bf45e0b14ee5c4022bdce40d58e8575fecd8dc97b3ff756653f2c1642ee00962"
+    },
+    "stop415.png": {
+      "size": 14340,
+      "sha256": "e633cf03ddd479fe9e5dce6bbb5cadd30acfc2d32af500339a1e143475012f3a"
+    },
+    "stores396.bin": {
+      "size": 8387792,
+      "sha256": "e3cb1c01f039ae523e9fbb79ca6d4a95241345b7bc8359ddf144c511da83c939"
+    },
+    "stores396green.json": {
+      "size": 1113,
+      "sha256": "c19c712db00be7169ecc838aef3ec14de67b7730c47e1bf6f1b2750204cdabb2"
+    },
+    "strand287.bin": {
+      "size": 16777216,
+      "sha256": "84b029fab2255cdf1ae1ac17d3b941721aac062a8c9c8d62d3f1abbb4b7ca900"
+    },
+    "strays273.bin": {
+      "size": 2436396,
+      "sha256": "febc294fa84247d7ace1827e5d1d4496a1b09e424420fe5398d1791ad5902445"
+    },
+    "stream221.bin": {
+      "size": 16613376,
+      "sha256": "2be7e7858cea132e6b6fd4ef777209d330bd7306467613d0ca5a25681cc7a245"
+    },
+    "streets140.png": {
+      "size": 3799545,
+      "sha256": "7372136ac5ea3075f169df96a0a5a2c676b6ed1e48cdc7c0e5d4097aeadffc78"
+    },
+    "substructure.bin": {
+      "size": 611839,
+      "sha256": "b172a657ff3bb0390a15aceeace6e1d58486464499c37e4bbb89604100019b25"
+    },
+    "suburban.bin": {
+      "size": 133976,
+      "sha256": "aeddc4e8b2f44c56f64fda1473c0c3c81321a9f1007b178134b9c96c2d36b536"
+    },
+    "sundries.bin": {
+      "size": 1307800,
+      "sha256": "cc50646b47f014000e5dae16bcfdf3c45a556344aea6480e999cb025e6bf79e6"
+    },
+    "sunrise410.hdr": {
+      "size": 10849841,
+      "sha256": "ebc1b7fcb6fd53eba8be79b9a36e554acd5986b0d6893bc83c13e63fbf98fcca"
+    },
+    "sussex374.bin": {
+      "size": 2977236,
+      "sha256": "2aef72e1d3ce38dbda454d2157a9e9e7c1eb415ae682c6637222b4f413fb9752"
+    },
+    "swell132.bin": {
+      "size": 25690112,
+      "sha256": "3a75feb13e86b67b313acae4e0a6b0b8def682787ed1505da52103389495d99d"
+    },
+    "swell283.bin": {
+      "size": 3634764,
+      "sha256": "dda784ebf151db5d38f4314df0c4dbfa50b1c5eb8ef4dd0d00d8492ec8b1c01c"
+    },
+    "swing.bin": {
+      "size": 488586,
+      "sha256": "86dd737dc5570fb78b5d150d2c7277fd479e9a5e2d28c7c9cca9d3f2594df6d9"
+    },
+    "tableland.bin": {
+      "size": 9247530,
+      "sha256": "6041183071bff8024a3890f95c879267667ab2d2ee7bd3b89dc920e052583f8c"
+    },
+    "tail231.bin": {
+      "size": 1968624,
+      "sha256": "ec96d1251c3ab08fd094e5ea0f23906bd260722b5eab3299ee32903a75fab354"
+    },
+    "tall399.bin": {
+      "size": 6067196,
+      "sha256": "f76a4a5885945310b756600d29fc60dedd6aa727ffd64dafab94aa09b836afee"
+    },
+    "tall399green.json": {
+      "size": 8471,
+      "sha256": "a0c1bd36eafa14973b55566c23c8b0f7778b7f101f3bd701adfa40a55ccd437a"
+    },
+    "talus.bin": {
+      "size": 23880483,
+      "sha256": "3a2e4172d0af47ea5f75f2129d7bad45312c10b846df5a2ce48d3c47358491b4"
+    },
+    "tenders.bin": {
+      "size": 334216,
+      "sha256": "b2503e4d4a4667d9885db2790be3982026ffa8620d2df798a55e6e27d67b0bd7"
+    },
+    "tenders.json": {
+      "size": 9621,
+      "sha256": "cdaf62743bb28ae4618f49dc0f22c1aa2f80e32e728a9768d60d5b2b6d5013fd"
+    },
+    "terrace363.bin": {
+      "size": 9887924,
+      "sha256": "c79b42b196ce6e1f315b3ef7a893871e1b8834c70a2da5f4474dbb5e9597ad3b"
+    },
+    "terraces210.bin": {
+      "size": 2070168,
+      "sha256": "f6d10be646d6fd1e74c86566993b85313e8961c4f33255806f491d32d5e4515a"
+    },
+    "terraces407.bin": {
+      "size": 8524092,
+      "sha256": "5c49408233aa0d865462ba242ea5a50b0dfea82b0cc34f9b0ab6366f947a7709"
+    },
+    "tide508.png": {
+      "size": 693752,
+      "sha256": "d664e341fe86ebdd6d3b92dbb5bcd19368de690d833c38ca007da6b088dbc2ff"
+    },
+    "title415.png": {
+      "size": 37834,
+      "sha256": "775242f0072380f5f8c6f23dc420bc3a5a3a48258b236029777b39b54560f5b9"
+    },
+    "topiary.bin": {
+      "size": 11827193,
+      "sha256": "e2e4c2fa02bef5cfc9aa1deb73baa800e4fa2fd3a5238c451ee774ce95d63bbb"
+    },
+    "towers.bin": {
+      "size": 960146,
+      "sha256": "3292ee2f3c9277d91bb5a7ee46980a14e9fbe5c4856abc4cfa74c5704b4557c9"
+    },
+    "towers340.bin": {
+      "size": 11614864,
+      "sha256": "44987130987e4818aa9f21001534caf5bcd07f0c770c868ec093b8f052d0fd3e"
+    },
+    "traces.bin": {
+      "size": 19871915,
+      "sha256": "649f717aa63cda40c748f1a1c451c40e511990e5e4f9a446eb2bff11456c9182"
+    },
+    "track141.json": {
+      "size": 9744,
+      "sha256": "6a256e4a35b4de6abe33d90883739948faabd8c9b2f3db384fb5cf8055d1c5aa"
+    },
+    "track150.json": {
+      "size": 7065,
+      "sha256": "7f966d03cc9f79c883637ac825657f0ca30d525ac0d2499b5f2c8ca33ed99c97"
+    },
+    "track171.json": {
+      "size": 43976,
+      "sha256": "4e008559e256af0e555ed2c8f6d467e2bd92de5bbbf052ecee3e858d7295c2ba"
+    },
+    "traffic405.bin": {
+      "size": 292296,
+      "sha256": "a650d0bff0e9d2f5b11adca9ef502f36514946aace2ca6a6af269a24111e480a"
+    },
+    "tree393.json": {
+      "size": 40809,
+      "sha256": "5d6ba5b594ff96d4762e03c73bef7b2954887ff7b068e09411d2a91d03874498"
+    },
+    "trees140.bin": {
+      "size": 37934016,
+      "sha256": "f5cacc4fd71a1c32d98da9ef07e247409f1e07668cb08d18ae236f825e084bc2"
+    },
+    "tufts509.bin": {
+      "size": 414656,
+      "sha256": "65e4110799d78f85fb100097d35bb9ef5c3a896285b7ce1f84fed53e17e74946"
+    },
+    "understory.bin": {
+      "size": 4362760,
+      "sha256": "40220a97362c7643968e93b40746e373f5ef081800d502e8b02ca531db7cd0c2"
+    },
+    "vault406.bin": {
+      "size": 15162652,
+      "sha256": "0f55e3cf71f028a262b5fcd57f28e27b3982942c4ab15980b47966e040fb60c2"
+    },
+    "verge.bin": {
+      "size": 8334670,
+      "sha256": "2bfd1ccc414d80b0c5553d68489e800d104d22d4645629060b3abd881d29c8fe"
+    },
+    "viaduct.bin": {
+      "size": 11480,
+      "sha256": "35475410088cbf07335a10cd3535043660e3c9578319950321c057be43a3a518"
+    },
+    "walama382.bin": {
+      "size": 9523312,
+      "sha256": "7922c8afc0eeaebcdbc82fb3dc9cd1e290495f8c9c7ab7b064a06c621883f48b"
+    },
+    "walama382.json": {
+      "size": 427155,
+      "sha256": "57dec3271fa3c00545786d89fcbc16ceffb214414332f614110f8196afb342fc"
+    },
+    "walk349.json": {
+      "size": 14507,
+      "sha256": "eb4ac15ce333155a73e6b02cdb0ca47695b6b43e5e03b837c2e6fc0e092911c2"
+    },
+    "walk385.json": {
+      "size": 7045,
+      "sha256": "59ea56ee52383ec80d7f460cf03940a3b602c0a00f38242f64ca3d2d0110cf2e"
+    },
+    "walks347.json": {
+      "size": 13408,
+      "sha256": "5684a3944cd8340c17681db8bcd02c7ba6850adbfaa0cd2a1c0d227f8670aedc"
+    },
+    "waratah390.bin": {
+      "size": 802768,
+      "sha256": "54f32c19f704e8d778c1c28cefadb24ede2cf5a486a31a4678ac6d506e1707f6"
+    },
+    "waterside.bin": {
+      "size": 22108313,
+      "sha256": "45ad033fc0fc66ed37d220d767764be45d54fca502c04991e97118499f535cb9"
+    },
+    "west156.jpg": {
+      "size": 6009617,
+      "sha256": "ab8f1735a5cc98eb2a7b697b3bca2dab6b4d06ea44eba603c0604c99c098beeb"
+    },
+    "west211.bin": {
+      "size": 1371760,
+      "sha256": "a38d876b6882c20e122079222150c929e3685023968471d0a9f21e339904fe45"
+    },
+    "wheel512.bin": {
+      "size": 133788,
+      "sha256": "2c5112bdd452f679fc1b21a89d0b450331d93b5771e1cafbb154d686d1125e96"
+    },
+    "white_plaster_02_diff_1k.jpg": {
+      "size": 527219,
+      "sha256": "a1ebbe091bd1ae93d2abd5de8d69f9003a8d0ee6532bcf9a87c2492c97051f23"
+    },
+    "white_plaster_02_nor_gl_1k.jpg": {
+      "size": 652310,
+      "sha256": "eb572ca3630d5bfde72e2601b1f02412da23ca005cd19384dced8690be4cb783"
+    },
+    "window212.json": {
+      "size": 20552,
+      "sha256": "fe104b8940db7d23101c15fdc878044591be56dac38fa946e604ba2adabf38c9"
+    },
+    "wisps271.bin": {
+      "size": 2207756,
+      "sha256": "b805bf786a08f25d3bea6732f9fac4397508e8030895fce6e3de82aacb05eb29"
+    },
+    "witsand_private_harbor_4k.hdr": {
+      "size": 23906367,
+      "sha256": "db353d470b6d91ce769f3ae125c0b780b649596bd5e88e8dce90a4a55bba3163"
+    },
+    "wood_planks_grey_diff_2k.jpg": {
+      "size": 998333,
+      "sha256": "31bdd475c6f1520fccc34a6823bfab8ba61ce5fd6dd97a3d1d868c21295e1000"
+    },
+    "wood_planks_grey_nor_gl_2k.jpg": {
+      "size": 647815,
+      "sha256": "466b35df82e1af23ece3882bda9b272a25ab6b89876dbeb369faf2eb50b4cb3a"
+    },
+    "wood_planks_grey_rough_2k.jpg": {
+      "size": 829157,
+      "sha256": "6df08068860c68dbdc1f5b37a69814bc981866ee9f60a9e3b9de67e498684039"
+    },
+    "yachtclub.json": {
+      "size": 4125,
+      "sha256": "be1b8a92987b3d5ba10428ad680033e908fb803d035060868beec631947a72c0"
+    },
+    "yards358.bin": {
+      "size": 1060500,
+      "sha256": "061d9e53a6f1854d09eac04274c80d8320d250e9fec604a2075c1bac90d331e3"
+    },
+    "yards369.bin": {
+      "size": 5233824,
+      "sha256": "8233c7953073f5c5fdb0657084b36b84a3d56ebc79fe06cc65ab0492ecf3532f"
+    }
+  },
+  "extra": {
+    ".gdignore": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Credits/LICENSE": {
+      "size": 1065,
+      "sha256": "a4fd8b61c7228f0523139715351452845baaf583cac00b3ed009e4d6eb4252f3"
+    },
+    "Credits/THIRD_PARTY_NOTICES.md": {
+      "size": 11364,
+      "sha256": "93c45f71c2e6d4779f864223b4b0a41206b987ddc96d9ec11d06f5111db03d21"
+    },
+    "Credits/licenses/CDLA-Permissive-2.0.txt": {
+      "size": 2354,
+      "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+    },
+    "Credits/licenses/Godot-license.txt": {
+      "size": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    "Credits/licenses/Godot-third-party.txt": {
+      "size": 97253,
+      "sha256": "2039020f520ebd55592070ede2ef38dfbc28a6550140008da004143872789e5d"
+    },
+    "Geography/README.md": {
+      "size": 2089,
+      "sha256": "2f9e4ee5aa5f29cbdc6e4b43ddebc9bb23b69177ce1050baa1cb4472e1ac7d20"
+    },
+    "Geography/harbour.jsonl": {
+      "size": 44593004,
+      "sha256": "b90beef0981104ea90758d40fae9967a7919090e06696fe25a5bd0668d3aa199"
+    },
+    "Geography/skyline.jsonl": {
+      "size": 13516803,
+      "sha256": "e205f1091a0c02cd947d63efe3d94d2923e4f3947191538e7e5f186bcb70eefe"
+    },
+    "Geography/water.wkb": {
+      "size": 258093,
+      "sha256": "7d614f6a79c650cf47a7cd7a7c2cee470fdd7547c76299d900b4f9c76cb97ff1"
+    }
+  },
+  "archive_size": 1460323900,
+  "archive_sha256": "8f51de6e943897231a324bd3623fff246b35e9fe09cf6448e62dcc501fd5bbe5"
+}

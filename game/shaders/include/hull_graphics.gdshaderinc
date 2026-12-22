@@ -1,0 +1,51 @@
+// All markings use longitudinal and transverse distances in metres.
+// Closed shapes are clipped by the actual moulding. Coarse vertical
+// resolution must integrate thin pinstripes instead of sampling stripes.
+float hull_s = UV.x;
+float hull_q = UV.y;
+float hull_f = max(.00115, fwidth(hull_s) * .648);
+float hull_g = max(.0064, fwidth(hull_q) * .731);
+float fore = hull_s + .584 * (hull_q - .41) + .124 * smoothstep(.19, .921, hull_q);
+float aft = hull_s - .371 * (hull_q - .22);
+float grad = max(hull_f, .421 * hull_g);
+vec3 ember = vec3(.896, .072, .0096);
+vec3 ginger = vec3(1., .139, .019);
+vec3 pearl = vec3(.73, .762, .699);
+ember = mix(ember, panel_enamel.rgb, panel_enamel.a);
+ginger = mix(ginger, panel_enamel.rgb * 1.061 + .125 * sail_border, panel_enamel.a);
+pearl = mix(pearl, sail_border, panel_enamel.a);
+vec3 carbon = vec3(.0057, .009, .0129);
+vec3 indigo = vec3(.016, .036, .057);
+vec3 ink = mix(carbon, indigo, .357 + .62 * smoothstep(.35, .982, hull_q));
+float blade = 1. - smoothstep(-.377 - grad, -.377 + grad, fore);
+float hull_shade = smoothstep(.991 - grad, .991 + grad, aft);
+float emberfield = max(blade, hull_shade);
+paint = mix(ink, mix(ember, ginger, .27 + .493 * hull_q), emberfield);
+float trace = 1. - smoothstep(.042 - grad, .042 + grad, abs(fore + .299));
+float secondary = 1. - smoothstep(.008 - grad, .008 + grad, abs(fore + .221));
+paint = mix(paint, pearl, .91 * trace);
+paint = mix(paint, ginger, secondary);
+float lower =
+    smoothstep(.09 - hull_g, .09 + hull_g, hull_q) * (1. - smoothstep(.158 - hull_g, .158 + hull_g, hull_q));
+float shoulder = smoothstep(.762 - hull_g, .762 + hull_g, hull_q);
+float hull_patch = smoothstep(.334, .802, aft) * (1. - smoothstep(.962, .993, aft));
+float hull_arrow = 1. - smoothstep(.009 - grad, .009 + grad, abs(aft - .935));
+float rune = 1. - smoothstep(.021 - grad, .021 + grad, abs(aft - .379));
+rune += 1. - smoothstep(.013 - grad, .013 + grad, abs(aft - .48));
+paint = mix(paint, pearl, hull_arrow);
+paint = mix(paint, mix(ginger, ember, hull_patch), min(1., .98 * rune));
+paint = mix(paint, ink, .794 * lower);
+float hull_sweep = .721 + .142 * smoothstep(-.562, -.308, hull_s) - .31 * smoothstep(.281, .927, hull_s);
+float brim = smoothstep(hull_sweep - hull_g, hull_sweep + hull_g, hull_q);
+float rail = 1. - smoothstep(.018 - hull_g, .018 + hull_g, abs(hull_q - hull_sweep + .051));
+float balance = smoothstep(-.84, -.317, hull_s) * (1. - smoothstep(.633, 1.08, hull_s));
+paint = mix(paint, ginger, brim* balance);
+paint = mix(paint, ember, rail* balance);
+paint = mix(paint, carbon, .57 * smoothstep(.956 - hull_g, .956 + hull_g, hull_q));
+float grain = clamp(yarn.a - .437, -.441, .441);
+paint *= 1. + .082 * grain;
+gloss = .215 + .044 * grain - .081 * lens + .042 * shoulder;
+metal = mix(.371, .21, emberfield);
+reflectance = .409;
+lacquer = .82;
+bump = (rain.rg - .5) * 1.237 + (yarn.rg - .5) * .037;

@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.gd text
+*.gdshader text
+*.gdshaderinc text
+*.godot text
+*.tscn text
+*.uid text linguist-generated
+*.import text linguist-generated
+game/assets.json text linguist-generated
+*.jpg binary
+*.png binary
+*.icns binary

@@ -1,0 +1,54 @@
+# The separate Sydney Harbour download and temporary installs.
+/game/Harbour/
+/game/.harbour-*/
+/Harbour/
+
+# Local Godot caches. Commit resource UIDs and import settings.
+.godot/
+.import/
+export_credentials.cfg
+export_presets.cfg
+*.translation
+*.tmp
+*.uid.tmp
+
+# Builds, exports and local signing files.
+/build/
+/dist/
+/exports/
+/Release/
+.build-*/
+*.app/
+*.zip
+*.pck
+*.dmg
+*.pkg
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+*.provisionprofile
+*.keystore
+
+# Editors, operating systems and Python.
+.DS_Store
+.AppleDouble/
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+*.py[cod]
+__pycache__/
+.venv/
+.pytest_cache/
+.env
+.env.*
+
+# Local saves and replays.
+/game/interface.cfg
+/game/harbour.json
+/game/*.trace
+/game/best.txt
+/game/quay.txt
