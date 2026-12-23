@@ -1,6 +1,6 @@
 # Tideway
 
-**Ride Sydney Harbour on a jet ski or a windsurf board.** Start on a ferry, press `Return` and the harbour is yours.
+**Sydney Harbour at 1:1 map scale.** A free, open-world jet ski and windsurfing game that runs in real time on a 16 GB MacBook Pro.
 
 <a href="https://youtu.be/uHut1D5Qumg">
   <picture>
@@ -10,11 +10,15 @@
   </picture>
 </a>
 
-**[Download for Apple silicon (1.39 GiB)](#play-on-a-mac)** · **[Watch the 60-second making-of film](https://youtu.be/uHut1D5Qumg)** · **[Explore the interactive story](https://gogoduck912.github.io/blog/making-tideway/)**
+**[Play on Apple silicon](#play-on-a-mac)** · **[12s uncut gameplay](https://youtu.be/Jns5eFptGW0)** · **[60s making-of film](https://youtu.be/uHut1D5Qumg)** · **[Interactive story](https://gogoduck912.github.io/blog/making-tideway/)**
 
-Race from Circular Quay to Manly, carve through Iron Cove or follow the Parramatta River west to Olympic Park. Pick from **60 launch points** and **15 courses**. Ferries, wind and wakes run offline in Godot 4.5.1.
+Press `Return` on a ferry and you’re on a jet ski. Jump a wake beside the Opera House, race from Circular Quay to Manly or ride west to Olympic Park. Pick from **60 launch points** and **15 courses**. The harbour runs offline.
 
-A free, single-player game by [Peike Li](https://gogoduck912.github.io/) with AI assistance in programming, artwork and testing.
+**Real time on my MacBook Pro** · M1 Pro, 16 GB, Metal, 1280 × 720 window. Three runs per preset from the Sydney Cove ferry to the jet ski averaged **42.8 fps on Sport** and **33.2 fps on Balanced**. The separate [uncut capture](https://youtu.be/Jns5eFptGW0) ran at about 40 fps with inputs replayed. [All six tests and frame times](https://gogoduck912.github.io/blog/making-tideway/#realtime).
+
+I built Tideway with **Astra + Fable (Codex + Claude), Blender and Godot 4.5.1**. The map uses real-world metres and **77,764 building footprints**. I used Blender’s Python API for an editable harbour scene. Godot handles the water, traffic, races and rider. [How the map works](https://gogoduck912.github.io/blog/making-tideway/#layers).
+
+A single-player game by [Peike Li](https://gogoduck912.github.io/) with AI assistance in programming, artwork and testing.
 
 [Controls](docs/CONTROLS.md) · [Build from source](docs/BUILD.md) · [Release files](https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0) · [Press kit](https://github.com/GoGoDuck912/Tideway/releases/download/v0.15.0/Tideway-Press-0.15.0.zip) · [Credits](THIRD_PARTY_NOTICES.md)
 
@@ -22,7 +26,7 @@ A free, single-player game by [Peike Li](https://gogoduck912.github.io/) with AI
 
 Download [`Tideway-0.15.0-macOS-arm64.zip`](https://github.com/GoGoDuck912/Tideway/releases/download/v0.15.0/Tideway-0.15.0-macOS-arm64.zip), extract it and open **Tideway.app**. The Mac download includes the entire harbour. It runs offline on Apple silicon and uses Metal. Allow 5 GB for the download, the extracted game and the shader cache.
 
-The app is signed locally and has no Apple notarisation. If macOS blocks it, use the source instructions below. The first launch can take several minutes while Metal compiles shaders. Start with **Balanced** and use `]` to change the graphics preset.
+The app is signed locally and has no Apple notarisation. If macOS blocks it, use the source instructions below. The first launch can take several minutes while Metal compiles shaders. Start with **Balanced** or choose **Sport** for a higher frame rate. Use `]` to change the graphics preset.
 
 **First ride** · Press `F3` on the title screen for a ferry tour. See a bay you like? Press `Return` to ride there. Hold `W` to accelerate, steer with `A` and `D`, then tap `G` above 25 km/h to jump.
 
@@ -53,7 +57,7 @@ I replayed the same steering and throttle without touching the jump key. The fir
 
 [![A jet ski airborne beside the Sydney Opera House. Compare two rides.](docs/images/jump.jpg)](https://gogoduck912.github.io/blog/making-tideway/#trial)
 
-[Watch both jumps in one 12-second clip](https://www.youtube.com/shorts/B30wB-JTDOQ) · [Scrub both runs side by side](https://gogoduck912.github.io/blog/making-tideway/#trial) · [Read the takeoff code](https://github.com/GoGoDuck912/Tideway/blob/v0.15.0/game/harbour.gd#L2124-L2168)
+[Watch both jumps in one 12-second clip](https://www.youtube.com/shorts/bAk3D5-iq6g) · [Scrub both runs side by side](https://gogoduck912.github.io/blog/making-tideway/#trial) · [Read the takeoff code](https://github.com/GoGoDuck912/Tideway/blob/v0.15.0/game/harbour.gd#L2124-L2168)
 
 In [Making Tideway](https://gogoduck912.github.io/blog/making-tideway/), switch between [street maps and seabed depths](https://gogoduck912.github.io/blog/making-tideway/#layers), [lift the Opera House roof](https://gogoduck912.github.io/blog/making-tideway/#model) and [change the angle between two sets of waves](https://gogoduck912.github.io/blog/making-tideway/#water). The experiments run in your browser.
 
