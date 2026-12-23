@@ -20,7 +20,7 @@ I built Tideway with **Astra + Fable (Codex + Claude), Blender and Godot 4.5.1**
 
 A single-player game by [Peike Li](https://gogoduck912.github.io/) with AI assistance in programming, artwork and testing.
 
-[Controls](docs/CONTROLS.md) · [Build from source](docs/BUILD.md) · [Release files](https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0) · [Press kit](https://github.com/GoGoDuck912/Tideway/releases/download/v0.15.0/Tideway-Press-0.15.0.zip) · [Credits](THIRD_PARTY_NOTICES.md)
+[Controls](docs/CONTROLS.md) · [Build from source](docs/BUILD.md) · [Release files](https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0) · [Press sheet (PDF)](https://gogoduck912.github.io/blog/making-tideway/media/Tideway-Press-Sheet.pdf) · [Press kit (146 MB)](https://github.com/GoGoDuck912/Tideway/releases/download/v0.15.0/Tideway-Press-0.15.0.zip) · [Credits](THIRD_PARTY_NOTICES.md)
 
 ## Play on a Mac
 
