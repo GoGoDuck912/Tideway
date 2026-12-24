@@ -10,11 +10,15 @@
   </picture>
 </a>
 
-**[Play on Apple silicon](#play-on-a-mac)** · **[12s uncut gameplay](https://youtu.be/Jns5eFptGW0)** · **[60s making-of film](https://youtu.be/uHut1D5Qumg)** · **[Interactive story](https://gogoduck912.github.io/blog/making-tideway/)**
+**[Play free on Mac](#play-on-a-mac)** · **[The 1-day build](https://gogoduck912.github.io/blog/making-tideway/one-day/)** · **[12s uncut gameplay](https://youtu.be/Jns5eFptGW0)** · **[60s making-of film](https://youtu.be/uHut1D5Qumg)** · **[Interactive story](https://gogoduck912.github.io/blog/making-tideway/)**
+
+**I built a playable Sydney Harbour in one day.** The first 14.4 km race ran from Darling Harbour to Manly. [See day one next to today’s free Mac release](https://gogoduck912.github.io/blog/making-tideway/one-day/#build).
 
 Press `Return` on a ferry and you’re on a jet ski. Jump a wake beside the Opera House, race from Circular Quay to Manly or ride west to Olympic Park. Pick from **60 launch points** and **15 courses**. The harbour runs offline.
 
 **Real time on my MacBook Pro** · M1 Pro, 16 GB, Metal, 1280 × 720 window. Three runs per preset from the Sydney Cove ferry to the jet ski averaged **42.8 fps on Sport** and **33.2 fps on Balanced**. The separate [uncut capture](https://youtu.be/Jns5eFptGW0) ran at about 40 fps with inputs replayed. [All six tests and frame times](https://gogoduck912.github.io/blog/making-tideway/#realtime).
+
+**The full ride to Manly** · On a separate 12.35 km trip from Circular Quay, my 16 GB M1 Pro averaged **40.9 fps at 720p on Balanced**. Cruise mode handled the steering and cameras. [Pick one of 37 markers and see the frame rate](https://gogoduck912.github.io/blog/making-tideway/one-day/#ride) or [watch all 10:25 uncut](https://www.youtube.com/watch?v=SXJSf65AO_k).
 
 I built Tideway with **Astra + Fable (Codex + Claude), Blender and Godot 4.5.1**. The map uses real-world metres and **77,764 building footprints**. I used Blender’s Python API for an editable harbour scene. Godot handles the water, traffic, races and rider. [How the map works](https://gogoduck912.github.io/blog/making-tideway/#layers).
 
