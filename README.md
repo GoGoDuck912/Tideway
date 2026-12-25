@@ -14,7 +14,7 @@
 
 **I built a playable Sydney Harbour in one day.** The first 14.4 km race ran from Darling Harbour to Manly. [See day one next to today’s free Mac release](https://gogoduck912.github.io/blog/making-tideway/one-day/#build).
 
-Press `Return` on a ferry and you’re on a jet ski. Jump a wake beside the Opera House, race from Circular Quay to Manly or ride west to Olympic Park. Pick from **60 launch points** and **15 courses**. The harbour runs offline.
+Press `Return` on a ferry and you’re on a jet ski. Jump a wake beside the Opera House, race from Circular Quay to Manly or ride west to Olympic Park. Pick from **60 launch points** and **15 courses**. The harbour runs offline. [Watch me take over the in-game trailer mid-jump (9s)](https://www.youtube.com/shorts/owgcOZqYSMU).
 
 **Real time on my MacBook Pro** · M1 Pro, 16 GB, Metal, 1280 × 720 window. Three runs per preset from the Sydney Cove ferry to the jet ski averaged **42.8 fps on Sport** and **33.2 fps on Balanced**. The separate [uncut capture](https://youtu.be/Jns5eFptGW0) ran at about 40 fps with inputs replayed. [All six tests and frame times](https://gogoduck912.github.io/blog/making-tideway/#realtime).
 
@@ -53,7 +53,9 @@ The app is signed locally and has no Apple notarisation. If macOS blocks it, use
 | Cruise | Follow a course at one of three speeds. Steer to take over. |
 | Cup series | Race three heats in each of six cups with separate standings for each difficulty. |
 
-Press `Shift+P` to watch a separate one-minute tour rendered live in the game. For a longer trip, choose **Ferry tour** on the title screen. Skip between 19 chapters, walk the deck in the final chapter or press `Return` to ride nearby. Both journeys use the same world as the game.
+**Take over the in-game trailer** · Press `Shift+P` at the title screen. Skip to a riding shot with `←` or `→` and press `Return` mid-jump. [Compare the two captures](https://gogoduck912.github.io/blog/making-tideway/one-day/#takeover) · [Watch the 38s walkthrough](https://www.youtube.com/watch?v=5vTLgayQIDg)
+
+For a longer trip, choose **Ferry tour** on the title screen. Skip between 19 chapters, walk the deck in the final chapter or press `Return` to ride nearby. Both journeys use the same world as the game.
 
 ## I pressed jump once. My jet ski left the water twice.
 
